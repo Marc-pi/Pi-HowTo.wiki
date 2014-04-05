@@ -1,6 +1,7 @@
 # Pi Overview
-1. What is made Pi of
-2. Requirements
+1. What is Pi
+2. Components and libs
+3. Requirements
 
 # Pi Install
 1. How to install Pi-Engine
