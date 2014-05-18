@@ -17,7 +17,7 @@ Welcome to the Pi-HowTo wiki!
 1. How to install a theme
 2. How to make a theme
 
-# Pï Modules
+# Pi Modules
 1. How to install a module
 2. How to make a module
 
