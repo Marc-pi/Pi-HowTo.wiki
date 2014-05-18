@@ -6,6 +6,8 @@ Each module has a /locale directory : language files have to be installed there.
 
 Ex : usr/module/locale/mymodule/locale/en for english
 
+Ex : www/setup/locale/en
+
 **2. How to translate Pi-Engine**
 
 Pi Engine uses Gettext library to manage its internationalization.
