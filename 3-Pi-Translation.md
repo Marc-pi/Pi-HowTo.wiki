@@ -8,6 +8,8 @@ Ex : usr/module/locale/mymodule/locale/en for english
 
 Ex : www/setup/locale/en
 
+Once uploaded in the right directory, don't forget to update your module (use the update all modules features from system module admin , it's easier).
+
 **2. How to translate Pi-Engine**
 
 Pi Engine uses Gettext library to manage its internationalization.
@@ -22,6 +24,7 @@ To translate a new language :
 * start to translate. You can mark some items as approximative if needed. those will not be displayed within Pi Engine until you unmark those. You can also comment your translation.
 * don't forget to save, it will generate automatically the associated .mo file
 * do the same for all .po files
+* once all done, upload, and don't forget to update all your modules to see your translation
  
 
 
