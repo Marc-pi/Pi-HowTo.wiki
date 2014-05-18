@@ -1,16 +1,24 @@
 # Pi Translation
-1. How to install a translation
-Each module has a /locale directory : language files have to be installed here 
+
+**1. How to install a translation**
+
+Each module has a /locale directory : language files have to be installed there
 ex : usr/module/locale/mymodule/locale/en for english
 
-2. How to translate Pi-Engine
+**2. How to translate Pi-Engine**
+
 Pi Engine uses Gettext library to manage its internationalization.
+
 To manage your translation,you'll need one famous tool : PoEdit
+
 To translate a new language : 
-* copy the .po files from already available languages (advise: copy english)
+* copy the .po files from already available languages (advised: copy english)
 * open with PoEdit one .po file, and select your language
 * go to Catalog/Preferences : add team on first tab, go to second tab and adapt path. Click on OK
-* Click on update button (update from sourcecode)
-* start to translate !
+* click on update button (update from sourcecode), so you retrieve all constant to be translated
+* start to translate. You can mark some items as approximative if needed. those will not be displayed within Pi Engine until you unmark those. You can also comment your translation.
+* don't forget to save, it will generate automatically the associated .mo file
+* do the same for all .po files
+ 
 
 
