@@ -3,23 +3,3 @@
 2. Components and libs
 3. Requirements
 
-# Pi Install
-1. How to install Pi-Engine
-2. How to uprade Pi-Engine
-
-# Pi Translation
-1. How to install a translation
-2. How to translate Pi-Engine
-
-# Pi Themes
-1. How to install a theme
-2. How to make a theme
-
-# Pï Modules
-1. How to install a module
-2. How to make a module
-
-# Pi Run Settings
-1. Cache Management
-2. Special configs
-
