@@ -2,8 +2,9 @@
 
 **1. How to install a translation**
 
-Each module has a /locale directory : language files have to be installed there
-ex : usr/module/locale/mymodule/locale/en for english
+Each module has a /locale directory : language files have to be installed there.
+
+Ex : usr/module/locale/mymodule/locale/en for english
 
 **2. How to translate Pi-Engine**
 
