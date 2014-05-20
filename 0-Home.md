@@ -25,4 +25,4 @@ Welcome to the Pi-HowTo wiki!
 1. Cache Management
 2. Special configs
 
-# How to contribute to Pi Engine Project
+# Contribute to Pi Engine Project
