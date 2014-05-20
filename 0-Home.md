@@ -26,3 +26,5 @@ Welcome to the Pi-HowTo wiki!
 2. Special configs
 
 # Contribute to Pi Engine Project
+1. GitHuB places
+2. How to contribute on GitHub
