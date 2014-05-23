@@ -10,8 +10,9 @@ Welcome to the Pi-HowTo wiki!
 2. How to uprade Pi-Engine
 
 # Pi Translation
-1. How to install a translation
-2. How to translate Pi-Engine
+1. What are the resources translatable
+2. How to install a translation
+3. How to translate Pi-Engine
 
 # Pi Themes
 1. How to install a theme
