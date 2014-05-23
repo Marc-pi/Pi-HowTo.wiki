@@ -1,6 +1,10 @@
 # Pi Translation
 
-**1. How to install a translation**
+**1. What are the resources translatable in Pi Engine framework?**
+
+All UIs can be translated : modules and Themes, mail send by the application
+
+**2. How to install a translation**
 
 Each module has a /locale directory : language files have to be installed there.
 
@@ -9,10 +13,6 @@ Ex : usr/module/locale/mymodule/locale/en for english
 Ex : www/setup/locale/en
 
 Once the translation package uploaded in the right module directory, don't forget to update your module  from system Module Operation panel (use the update all modules features from system module admin , it's easier).
-
-**2. What are the resources translatable in Pi Engine framework?**
-
-All UIs can be translated : modules and Themes, mail send by the application
 
 **3. How to translate Pi-Engine**
 
