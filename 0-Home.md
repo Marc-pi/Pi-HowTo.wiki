@@ -23,8 +23,9 @@ Welcome to the Pi-HowTo wiki!
 2. How to make a module
 
 # Pi Run Settings
-1. Cache Management
-2. Special configs
+1. Special configs
+2. Speed up tips
+3. Cache Management
 
 # Contribute to Pi Engine Project
 1. GitHuB repository
