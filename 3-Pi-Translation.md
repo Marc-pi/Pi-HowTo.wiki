@@ -8,6 +8,7 @@ And this covers also Front and Admin sides.
 
 By default, Pi Engine runs UTF8 character sets.
 
+
 **2. How to install a translation**
 
 Each module has a /locale directory : language files have to be installed there.
