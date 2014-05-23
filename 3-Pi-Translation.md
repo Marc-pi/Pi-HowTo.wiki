@@ -26,6 +26,7 @@ To translate a new language :
 * go to Catalog/Preferences : add team on first tab, go to second tab and adapt the path to the source code from your local (to be sure to have up to date values to translate). Click then on OK when changes done.
 * click on update button (update from sourcecode), so you retrieve all constant to be translated
 * start to translate. You can mark some items as approximative if needed. those will not be displayed within Pi Engine until you unmark those. You can also comment your translation.
+* Be careful with texts with apostrophes : use proper delimiters in the proper situation (php, JS, phtml)
 * don't forget to save, it will generate automatically the associated .mo file
 * do the same for all .po files
 * once all done, upload, and don't forget to update all your modules to see your translation
