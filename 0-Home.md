@@ -5,7 +5,7 @@ Welcome to the Pi-HowTo wiki!
 2. Components and libs
 3. Requirements
 
-# Pi Install
+# Pi Install / Upgrade
 1. How to install Pi-Engine
 2. How to uprade Pi-Engine
 
