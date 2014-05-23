@@ -4,7 +4,7 @@
 
 All UIs can be translated : installer, modules and Themes, even mail send by the application. 
 
-And this covers also Front and Admin sides.
+And this covers also Front and Admin sides, and error messages displayed (404 and dispatch errors).
 
 By default, Pi Engine runs UTF8 character sets.
 
