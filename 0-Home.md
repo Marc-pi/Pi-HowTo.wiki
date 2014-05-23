@@ -9,7 +9,7 @@ Welcome to the Pi-HowTo wiki!
 1. How to install Pi-Engine
 2. How to uprade Pi-Engine
 
-# Pi Translation
+# [Pi Translation](https://github.com/Marc-pi/Pi-HowTo/wiki/3-Pi-Translation)
 1. What are the resources translatable
 2. How to install a translation
 3. How to translate Pi-Engine
