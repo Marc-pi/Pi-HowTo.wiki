@@ -1,3 +1,7 @@
 # Pi Run Settings
-1. Cache Management
-2. Special configs
+
+1. Special configs
+
+2. Speed up tips
+
+3. Cache Management
