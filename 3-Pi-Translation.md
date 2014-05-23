@@ -10,7 +10,11 @@ Ex : www/setup/locale/en
 
 Once the translation package uploaded in the right module directory, don't forget to update your module  from system Module Operation panel (use the update all modules features from system module admin , it's easier).
 
-**2. How to translate Pi-Engine**
+**2. What are the resources translatable in Pi Engine framework?**
+
+All UIs can be translated : modules and Themes, mail send by the application
+
+**3. How to translate Pi-Engine**
 
 Pi Engine uses Gettext library to manage its internationalization.
 
