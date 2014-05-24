@@ -8,6 +8,12 @@ Pi Engine project is hosted on GitHub in 2 areas, from where you will be able to
 See http://en.wikipedia.org/wiki/GitHub
 Basically, it hosts projects because it provides a powerfull revision & source control system, and also collaborative tools (like this wiki, the issue tracker, etc.).
 
+## Do i need an extra tool ?
+It depends what is your contribution : 
+
+* To declare bugs : NO. You will do this directly on GitHub project repository
+
+* To propose code : YES
 As it is located on GitHub, you'll need a tool to work on this platform and being able to contribute.
 For a start, you can use GitHub official tools
 * GitHub for Mac : https://mac.github.com/
