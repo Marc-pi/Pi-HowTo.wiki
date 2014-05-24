@@ -29,8 +29,8 @@ Simply use the issue tracker of GitHub, for the proper branch
 
 You'll need a tool to manage the interaction between the official repo, your fork, and your local repo, and so to be able to code contribute.
 For a start, you can use GitHub official tools
-** GitHub for Mac : https://mac.github.com/
-** GitHub for Windows : https://windows.github.com/
-** GitHub on terminal  : you need a command line tool
+* GitHub for Mac : https://mac.github.com/
+* GitHub for Windows : https://windows.github.com/
+* GitHub on terminal  : you need a command line tool
 
 There are other tools available on the web, use google to find the best of them !
