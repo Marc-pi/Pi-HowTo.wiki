@@ -14,6 +14,8 @@ For a start, you can use GitHub official tools
 * GitHub for Windows : https://windows.github.com/
 * GitHub on terminal  : you need a command line tool
 
+There are other tools available on the web, use google to find the best of them !
+
 ##  Working principles
 * **1-fork** the project into your github account : it creates a copy in your GitHub account, that's the way to be able to collaborate to a project. Everyone works on its local code, and then push their contribution to the official project repository. You can work directly from the GitHub website (click on the fork button) : once forked, you will able then to work on your own project copy with those tools.
 * **2-clone** the projet : it creates locally on your laptop/desktop a copy of your fork. The Git Tools will help to make that, and then to manage the merge from your local code to your fork repository.
