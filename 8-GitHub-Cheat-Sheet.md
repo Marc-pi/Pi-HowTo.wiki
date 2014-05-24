@@ -1,5 +1,13 @@
+
+**How to sync my fork with source project ?**
+
+`git remote add upstream https://github.com/pi-engine/pi.git` # Assigns the original repo to a remote called "upstream"
+
 **How to sync the upstream with my fork ?**
 
+`git fetch upstream` # Pulls in changes from the source project repo not present in your fork repository, without modifying your local files. Allows you to review first.
+
+`git merge upstream/develop` # merge fetched changes into your local working files.
 
 To know more [GitHub Help /working with upstream](https://help.github.com/categories/18/articles)
 
