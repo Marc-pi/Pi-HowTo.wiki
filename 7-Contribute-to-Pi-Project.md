@@ -5,7 +5,7 @@ Pi Engine project is hosted on GitHub in 2 areas, from where you will be able to
 * for modules : https://github.com/pi-module
 
 What is GitHub ? See http://en.wikipedia.org/wiki/GitHub
-Basically, it hosts projects because it provides a revision source control system, and collaborative tools.
+Basically, it hosts projects because it provides a powerfull revision & source control system, and also collaborative tools (like this wiki, the issue tracker, etc.).
 
 As it is located on GitHub, you'll need a tool to work on this platform and being able to contribute.
 For a start, you can use GitHub official tools
