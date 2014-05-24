@@ -13,7 +13,9 @@ For a start, you can use GitHub official tools
 * GitHub for Windows : https://windows.github.com/
 * GitHub on terminal  : you need a command line tool
 
-Then, the working principles are :+1: 
+Then, the working principles are :
+* **1-fork** the project into your github account : it creates a copy in your GitHub account, that's the way to be able to collaborate to a project. Everyone works on its local code, and then push their contribution to the official project repository. You can work directly from the GitHub website (click on the fork button) : once forked, you will able then to work on your own project copy with those tools.
+* **2-clone** locally on your laptop/desktop your fork : the Git Tools will help to make that
 
 2. How to declare a bug ?
 
