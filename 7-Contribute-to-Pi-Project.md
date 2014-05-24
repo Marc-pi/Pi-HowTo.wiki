@@ -15,8 +15,8 @@ For a start, you can use GitHub official tools
 
 Then, the working principles are :
 * **1-fork** the project into your github account : it creates a copy in your GitHub account, that's the way to be able to collaborate to a project. Everyone works on its local code, and then push their contribution to the official project repository. You can work directly from the GitHub website (click on the fork button) : once forked, you will able then to work on your own project copy with those tools.
-* **2-clone** locally on your laptop/desktop your fork : the Git Tools will help to make that, and then to manage the merge from your local code to your fork repository.
-* **3-pull a request** to the offical project repository : you will do that directly from the GitHub website also
+* **2-clone** the projet : it creates locally on your laptop/desktop a copy of your fork. The Git Tools will help to make that, and then to manage the merge from your local code to your fork repository.
+* **3-pull a request** to the official project repository : it's the action to send your code for review to the project. You will do that directly from the GitHub website also, there is a diff feature that compared the official project code to your fork code.
 
 2. How to declare a bug ?
 
