@@ -1,4 +1,3 @@
-
 **How to sync the upstream with my fork ?**
 
 
