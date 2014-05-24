@@ -5,6 +5,11 @@ To know more [GitHub Help /working with upstream](https://help.github.com/catego
 
 **How to fix my upstream that does not work anymore ?**
 
+`git remote -v` : list all remote
+
+in most cases, it's because you deleted your fork. Upstreams are not deleted when deleting forks, you have to Reset it
+
+`git remote set-url upstream [YOUR URL]`
 
 **How to select what commit i add in a pull request?**
 
