@@ -1,6 +1,7 @@
 **How to sync the upstream with my fork ?**
 
 
+To know more https://help.github.com/categories/18/articles
 
 **How to fix my upstream that does not work anymore ?**
 
@@ -15,3 +16,9 @@ In most case, the team accepts your pull request except few commits. You just ha
 **How to ** 
 
 
+## Other good ressources
+https://help.github.com/categories/18/articles
+https://help.github.com/categories/63/articles
+https://help.github.com/articles/git-cheatsheet
+https://github.com/tiimgreen/github-cheat-sheet
+https://help.github.com/categories/19/articles
