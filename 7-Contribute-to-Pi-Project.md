@@ -12,13 +12,12 @@ Basically, it hosts projects because it provides a powerfull revision & source c
 It depends what is your contribution : 
 
 * To declare bugs : NO. You will do this directly on GitHub project repository
-
 * To propose code : YES
 As it is located on GitHub, you'll need a tool to work on this platform and being able to contribute.
 For a start, you can use GitHub official tools
-* GitHub for Mac : https://mac.github.com/
-* GitHub for Windows : https://windows.github.com/
-* GitHub on terminal  : you need a command line tool
+** GitHub for Mac : https://mac.github.com/
+** GitHub for Windows : https://windows.github.com/
+** GitHub on terminal  : you need a command line tool
 
 There are other tools available on the web, use google to find the best of them !
 
