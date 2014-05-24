@@ -4,6 +4,7 @@
 To know more [GitHub Help /working with upstream](https://help.github.com/categories/18/articles)
 
 **How to fix my upstream that does not work anymore ?**
+
 In most cases, it's because you deleted your fork. Upstreams are not deleted when deleting forks, you have to Reset it.
 
 `git remote -v` : list all remotes urls for origin and master, for each fetch and pull methods
