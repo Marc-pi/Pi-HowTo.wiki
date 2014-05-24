@@ -5,7 +5,7 @@ To know more [GitHub Help /working with upstream](https://help.github.com/catego
 
 **How to fix my upstream that does not work anymore ?**
 
-`git remote -v` : list all remote
+`git remote -v` : list all remotes urls for origin and master, for each fetch and pull methods
 
 in most cases, it's because you deleted your fork. Upstreams are not deleted when deleting forks, you have to Reset it
 
