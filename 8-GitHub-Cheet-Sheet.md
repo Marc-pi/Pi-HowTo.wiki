@@ -5,6 +5,8 @@
 **How to fix my upstream that does not work anymore ?**
 
 
+**How to select what commit i add in a pull request?**
+
 **How to update an open Pull Request ?**
 
 If the Pull Request is still opened, you can update it buy simply creating another pull request, it will add your commits to to existing open pull request.
