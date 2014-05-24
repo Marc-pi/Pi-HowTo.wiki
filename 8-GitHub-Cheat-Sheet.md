@@ -19,6 +19,6 @@ In most case, the team accepts your pull request except few commits. You just ha
 ## Other good ressources
 * [managing remotes](https://help.github.com/categories/18/articles)
 * [collaborating](https://help.github.com/categories/63/articles)
-* [xx](https://help.github.com/articles/git-cheatsheet)
-* [xx](https://github.com/tiimgreen/github-cheat-sheet)
-* [xx](https://help.github.com/categories/19/articles)
+* [Offical Cheat Sheet](https://help.github.com/articles/git-cheatsheet)
+* [Another Cheat Sheet](https://github.com/tiimgreen/github-cheat-sheet)
+* [Using Git](https://help.github.com/categories/19/articles)
