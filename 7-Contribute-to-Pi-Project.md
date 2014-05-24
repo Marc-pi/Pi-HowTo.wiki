@@ -1,2 +1,23 @@
-1. GitHuB repository
-2. How to contribute on GitHub
+1. How to contribute to Pi-Engine repository?
+
+Pi Engine project is hosted on GitHub in 2 areas, from where you will be able to contribute
+* for core and core modules : https://github.com/pi-engine
+* for modules : https://github.com/pi-module
+
+What is GitHub ? See http://en.wikipedia.org/wiki/GitHub
+Basically, it hosts projects because it provides a revision source control system, and collaborative tools.
+
+As it is located on GitHub, you'll need a tool to work on this platform and being able to contribute.
+For a start, you can use GitHub official tools
+* GitHub for Mac : https://mac.github.com/
+* GitHub for Windows : https://windows.github.com/
+* GitHub on terminal  : you need a command line tool
+
+Then, the working principles are :+1: 
+
+2. How to declare a bug ?
+
+Simply use the issue tracker of GitHub, for the proper branch
+
+3. How to propose a code improvement ?
+
