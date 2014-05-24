@@ -34,3 +34,7 @@ For a start, you can use GitHub official tools
 * GitHub on terminal  : you need a command line tool
 
 There are other tools available on the web, use google to find the best of them !
+
+## Pi Engine GitHub Usages
+
+See https://github.com/pi-engine/pi/blob/master/README-GIT.md
