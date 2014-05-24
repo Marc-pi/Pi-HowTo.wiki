@@ -1,7 +1,7 @@
 **How to sync the upstream with my fork ?**
 
 
-To know more https://help.github.com/categories/18/articles
+To know more [GitHub Help /working with upstream](https://help.github.com/categories/18/articles)
 
 **How to fix my upstream that does not work anymore ?**
 
