@@ -1,6 +1,11 @@
 # 1. Special configs
 
-# 2. Speed up tips
+# 2. How to speed up your site?
+
+* activate the right cache engine
+* activate cache on the right page
+* set the right environment  (production : will deactivate the debug)
+* set right server configs (ex PHP-FPM for shared hosting)
 
 # 3. Cache Management
 
