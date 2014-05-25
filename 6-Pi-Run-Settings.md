@@ -6,7 +6,7 @@
 
 # 4. How to close your site
 
-*in var/config/engine.php
+* in var/config/engine.php
 setting to 1 the site_close value closes completely the access the site, even the admin side
-*in lib/Pi/Application/Boostrap/Resource/Permission.php
+* in lib/Pi/Application/Boostrap/Resource/Permission.php
 `'check_close' => false` #deactive the site close for admins 
