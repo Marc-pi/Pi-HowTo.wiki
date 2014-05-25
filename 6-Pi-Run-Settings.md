@@ -7,6 +7,7 @@
 * set the right environment  (production : will deactivate the debug) in var/config/engine.php 
 * set right server configs (ex PHP-FPM for shared hosting)
 * deactivate word censoring
+* activate page compression in var/config/config.application.php
 
 # 3. Cache Management
 
