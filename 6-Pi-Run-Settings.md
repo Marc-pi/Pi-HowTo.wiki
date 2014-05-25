@@ -8,9 +8,8 @@
 
 * in var/config/engine.php
 
-`'site_close'    => 0`
-setting to 1 the site_close value closes completely the access the site, even the admin side
+`'site_close'    => 0` # set to 1 to close access to the site
 
 * in lib/Pi/Application/Boostrap/Resource/Permission.php
 
-`'check_close' => false` #deactive the site close for admins 
+`'check_close' => false` #deactive the site close for admins, set to 1 for close to all users
