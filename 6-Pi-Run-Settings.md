@@ -4,7 +4,7 @@
 
 * choose the right cache method (cf installer)
 * activate cache on the right pages, full cache life time on static pages (ex: page module)
-* set the right environment  (production : will deactivate the debug)
+* set the right environment  (production : will deactivate the debug) in var/config/engine.php 
 * set right server configs (ex PHP-FPM for shared hosting)
 * deactivate word censoring
 
