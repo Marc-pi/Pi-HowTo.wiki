@@ -13,7 +13,7 @@ Each module has a /locale directory : language files have to be installed there.
 
 > Ex : usr/module/locale/mymodule/locale/en for english
 
-Once the translation package uploaded in the right module directory, don't forget to update your module  from system Module Operation panel (use the update all modules features from system module admin , it's easier).
+Once the translation package uploaded in the right module directory, don't forget to update your module  from Operation + system -> Modules -> update or update all.
 
 **3. How to translate Pi-Engine**
 
