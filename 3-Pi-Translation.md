@@ -1,11 +1,10 @@
-
 # Pi Translation
 
 **1. What are the resources translatable in Pi Engine framework?**
 
 All UIs can be translated : installer, modules and Themes, even mail send by the application. 
 
-And this covers also Front and Admin sides, and error messages displayed (404 and dispatch errors).
+And this covers also Front and Admin sides, and error messages displayed (404, dispatch errors, etc.).
 
 By default, Pi Engine runs UTF8 character sets.
 
