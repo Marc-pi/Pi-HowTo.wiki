@@ -87,7 +87,7 @@ Often you commit several commits to your forked repo. Before pulling a request t
 You need to create a branch and then select the commits to add into that new branch
 
 * `git fetch upstream` //get the latest changes from the original repo
-* `git checkout -b my_new_feature upstream/develop` //create a new branch, starting from the master in the original repo
+* `git checkout -b my_new_feature upstream/develop` //create a new branch, starting from the develop branch of the original repo
 * `git cherry-pick WHATEVER_COMMIT_ID_I_WANT` //select the commit I want and add it to this new branch
 * `git push origin my_new_feature` //push the new branch to my fork
 
