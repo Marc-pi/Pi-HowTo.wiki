@@ -121,6 +121,10 @@ When you want to share some work with the upstream maintainers :
   * merge the updates from upstream in your local branch which will record a merge commit. This will clutter the upstream repository.
   * (preferable)Rebase your local branch on top of the updates from upstream and do a force push onto your remote branch: `git push -f origin feature-x`
 
+** How to delete a branch?**
+* you can do directly from GitHub tool
+* or use the command line `git branch -d newfeature`
+
 ## other tips
 * pull is a combination of the commands fetch and merge
 * sometimes it's quicker to delete his fork and commit again
