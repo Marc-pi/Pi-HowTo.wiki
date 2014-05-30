@@ -38,7 +38,7 @@ In most case, the team accepts your pull request except few commits. You just ha
 
 * Make sure that you're on your master branch:
 
-`git checkout master`
+`git checkout develop`
 
 * Rewrite your develop branch so that any commits of yours that aren't already in upstream/develop are replayed on top of that other branch:
 
