@@ -3,6 +3,7 @@
 Pi Engine project is hosted on GitHub in 2 areas, from where you will be able to contribute
 * for core and core modules : https://github.com/pi-engine
 * for modules : https://github.com/pi-module
+* for themes : https://github.com/pi-theme
 
 ## What is GitHub ? 
 See http://en.wikipedia.org/wiki/GitHub
