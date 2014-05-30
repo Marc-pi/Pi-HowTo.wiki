@@ -65,13 +65,13 @@ Often you commit several commits to your forked repo. Before pulling a request t
 * list all commits made : `git log`
 * squash the last 3 commits into one : `git rebase -i HEAD~3` (make an interactive rebase) 
 * this will list the latest 3 commits in text editor
-**  pick df94881 commit1 
-**  pick a7323e5 commit1 
-**  pick 3ead26f commit1
+  * pick df94881 commit1
+  *  pick a7323e5 commit2 
+  *  pick 3ead26f commit3
 *  change to
-**  pick df94881 commit1 
-**  squash a7323e5 commit1 
-**  squash 3ead26f commit1
+  *  pick df94881 commit1 
+  * squash a7323e5 commit2 
+  * squash 3ead26f commit3
 * save/quit : text editor will ask for description
 * save/quit again
 
