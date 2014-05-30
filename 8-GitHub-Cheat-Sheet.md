@@ -30,11 +30,11 @@ your goal is to follow up changes across repos, and apply them when needed after
 
 **What is a rebase ?**
 
-* Make sure that you're on your master branch:
+* Make sure that you're on your develop branch:
 
 `git checkout develop`
 
-* Rewrite your develop branch so that any commits of yours that aren't already in upstream/develop are replayed on top of that other branch. This rewrite the history of your master branch. 
+* Rewrite your develop branch so that any commits of yours that aren't already in upstream/develop are replayed on top of that other branch. This rewrite the history of your develop branch. 
 
 `git rebase upstream/develop`
 
