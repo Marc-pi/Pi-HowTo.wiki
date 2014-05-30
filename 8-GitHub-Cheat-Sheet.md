@@ -1,6 +1,6 @@
 **How to sync my fork with source project ?**
 
-`git remote add upstream https://github.com/pi-engine/pi.git` # Assigns the original repo to a remote called "upstream"
+`git remote add upstream https://github.com/pi-engine/pi.git` # Assigns the original repo to a remote called "upstream" = create a shortcut
 
 **How to sync the upstream with my fork ?**
 
@@ -35,7 +35,7 @@ your goal is to follow up changes across repos, and apply them when needed after
 If the Pull Request is still opened, you can update it buy simply creating another pull request, it will add your commits to to existing open pull request.
 In most case, the team accepts your pull request except few commits. You just have to fix or to revert and create a new pull request, that will update automatically the opened existing pull request.
 
-**What is a rebase**
+**What is a rebase ?**
 
 * Make sure that you're on your master branch:
 
@@ -50,6 +50,14 @@ In most case, the team accepts your pull request except few commits. You just ha
 `git push -f origin master`
 
 Rather than having to rebase your own master branch to ensure you are starting with clean state, you should probably work on a separate branch and make a pull request from that. This keeps your master clean for any future merges and it stops you from having to rewrite history with -f which messes up everyone that could have cloned your version.
+
+**How to work with branches ?**
+
+Switch off of the 'master' branch and onto a different branch for your new feature. It's important to do this because you can only have onePull Requestper branch, so if you want to submit more than one fix, you'll need to have multiple branches.
+
+* Make a new branch  : `git branch newfeature`
+* Switch to it : `git checkout newfeature`
+* to Confirm you're in this branch  : `git branch`. 
 
 **How to ** 
 
