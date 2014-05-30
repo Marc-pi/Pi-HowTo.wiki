@@ -80,9 +80,7 @@ Often you commit several commits to your forked repo. Before pulling a request t
 * you can create it directly from github.com from your fork (NB you can play with `switching the base` to make a Pull Request from your fork to origin , or from the origin to your fork)
 
 
-
 **How to select what commit i add in a pull request?**
-
 
 
 **How to update an open Pull Request ?**
@@ -109,7 +107,7 @@ When you want to share some work with the upstream maintainers :
   * `git checkout -b feature-x`
 * some work and some commits happen
 * some time passes
-* rebase instead then merge to make sure the upstream has a clean set of commits (ideally one) to evaluate:
+* rebase (instead than merge) to make sure the upstream has a clean set of commits (ideally one) to evaluate:
   * `git fetch upstream`
   * `git rebase upstream/master`
 
