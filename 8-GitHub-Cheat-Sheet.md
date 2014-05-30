@@ -34,13 +34,13 @@ your goal is to follow up changes across repos, and apply them when needed after
 
 `git checkout develop`
 
-* Rewrite your develop branch so that any commits of yours that aren't already in upstream/develop are replayed on top of that other branch. This rewrite the history of your master branch. If you don't want to rewrite the history of your master branch (for example because other people may have cloned it) then you should replace the last command with `git merge upstream/master`
+* Rewrite your develop branch so that any commits of yours that aren't already in upstream/develop are replayed on top of that other branch. This rewrite the history of your master branch. If you don't want to rewrite the history of your master branch (for example because other people may have cloned it) then you should replace the last command with `git merge upstream/develop`
 
 `git rebase upstream/develop`
 
  * Force the push in order to push it to your own forked repository on GitHub
 
-`git push -f origin master`
+`git push -f origin develop`
 
 Rather than having to rebase your own master branch to ensure you are starting with clean state, you should probably work on a separate branch and make a pull request from that. This keeps your master clean for any future merges and it stops you from having to rewrite history with -f which messes up everyone that could have cloned your version.
 
@@ -69,8 +69,9 @@ Often you commit several commits to your forked repo. Before pulling a request t
 * save/quit again
 
 **How to make a pull request?** 
+* `git push origin newfeature` : push your branch code to your fork
 * you can create it directly from github.com from your fork (NB you can play with `switching the base` to make a Pull Request from your fork to origin , or from the origin to your fork)
-* `git push origin newfeature` then finish things online on github.com
+
 **How to select what commit i add in a pull request?**
 
 **How to update an open Pull Request ?**
