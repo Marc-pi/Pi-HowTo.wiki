@@ -1,4 +1,3 @@
-
 **How to sync my fork with source project ?**
 
 `git remote add upstream https://github.com/pi-engine/pi.git` # Assigns the original repo to a remote called "upstream"
@@ -34,6 +33,16 @@ your goal is to follow up changes across repos, and apply them when needed after
 
 If the Pull Request is still opened, you can update it buy simply creating another pull request, it will add your commits to to existing open pull request.
 In most case, the team accepts your pull request except few commits. You just have to fix or to revert and create a new pull request, that will update automatically the opened existing pull request.
+
+**What is a rebase**
+
+* Make sure that you're on your master branch:
+
+`git checkout master`
+
+* Rewrite your develop branch so that any commits of yours that aren't already in upstream/develop are replayed on top of that other branch:
+
+`git rebase upstream/develop`
 
 **How to ** 
 
