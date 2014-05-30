@@ -66,15 +66,13 @@ When you want to share some work with the upstream maintainers :
 * some work and some commits happen
 * some time passes
 * rebase instead then merge to make sure the upstream has a clean set of commits (ideally one) to evaluate:
-
-`git fetch upstream`
-`git rebase upstream/master`
+  * `git fetch upstream`
+  * `git rebase upstream/master`
 
 * when you’re satisfied you push it to your remote repository. 
   * If you need to squash a few commits into one you can use the awesome rebase interactive at this point.
   * After the above, publish your work in your remote fork with a simple push: 
-
-`git push origin feature-x`
+       * `git push origin feature-x`
 
 
 **What is squash command?**
