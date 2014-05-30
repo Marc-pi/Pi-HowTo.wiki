@@ -71,6 +71,10 @@ When you want to share some work with the upstream maintainers :
   * After the above, publish your work in your remote fork with a simple push: 
        * `git push origin feature-x`
 
+* You get some feedback from the upstream maintainers. You have a few options if you have to update your remote branch feature-x after you published it. There are few options : 
+  * Create a new branch altogether with the updates from you and the upstream.
+  * merge the updates from upstream in your local branch which will record a merge commit. This will clutter the upstream repository.
+  * (preferable)Rebase your local branch on top of the updates from upstream and do a force push onto your remote branch: `git push -f origin feature-x`
 
 **What is squash command?**
 Often you commit several commits to your forked repo. Before pulling a request to origin, you want to group commits per subjects into well-labelled commits.
