@@ -98,7 +98,9 @@ Switch off of the 'master' branch and onto a different branch for your new featu
 
 * Make a new branch  : `git branch newfeature`
 * Switch to it : `git checkout newfeature`
-* to Confirm you're in this branch  : `git branch`. 
+(* simplified command : `git checkout -b newfeature`)
+
+NB : to Confirm you're in this branch  : `git branch`. 
 
 Generally you want to keep your local develop branch as a close mirror of the upstream develop and execute any work in feature branches (that might become pull requests later).
 
