@@ -71,7 +71,7 @@ Often you commit several commits to your forked repo. Before pulling a request t
 * save/quit again
 
 **How to make a pull request?** 
-* `git push origin newfeature` : push your branch code to your fork
+* `git push origin newfeature` : push your branch code to your fork (this is normally made by your GitHub tool)
 * you can create it directly from github.com from your fork (NB you can play with `switching the base` to make a Pull Request from your fork to origin , or from the origin to your fork)
 
 **How to select what commit i add in a pull request?**
