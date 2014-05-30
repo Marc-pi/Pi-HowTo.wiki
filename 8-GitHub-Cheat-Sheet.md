@@ -46,7 +46,7 @@ NB : If you don't want to rewrite the history of your master branch (for example
 
 `git push -f origin develop`
 
-Rather than having to rebase your own master branch to ensure you are starting with clean state, you should probably work on a separate branch and make a pull request from that. This keeps your master clean for any future merges and it stops you from having to rewrite history with -f which messes up everyone that could have cloned your version.
+Rather than having to rebase your own master branch to ensure you are starting with clean state, you should probably work on a separate branch and make a pull request from that. This keeps your master clean for any future merges and it stops you from having to rewrite history with -f which messes up everyone that could have cloned your version. Rewriting history of shared repositories and branches is something you should NEVER do.
 
 **How to work with branches ?**
 
@@ -55,6 +55,26 @@ Switch off of the 'master' branch and onto a different branch for your new featu
 * Make a new branch  : `git branch newfeature`
 * Switch to it : `git checkout newfeature`
 * to Confirm you're in this branch  : `git branch`. 
+
+Generally you want to keep your local develop branch as a close mirror of the upstream develop and execute any work in feature branches (that might become pull requests later).
+
+When you want to share some work with the upstream maintainers you branch off master, create a feature branch and when you’re satisfied you push it to your remote repository.
+In your feature-branch, you can also use rebase instead then merge to make sure the upstream has a clean set of commits (ideally one) to evaluate:
+	
+`git checkout -b feature-x`
+
+#some work and some commits happen
+#some time passes
+
+`git fetch upstream`
+`git rebase upstream/master`
+
+If you need to squash a few commits into one you can use the awesome rebase interactive at this point.
+
+After the above, publish your work in your remote fork with a simple push:
+
+`git push origin feature-x`
+
 
 **What is squash command?**
 Often you commit several commits to your forked repo. Before pulling a request to origin, you want to group commits per subjects into well-labelled commits.
