@@ -60,9 +60,7 @@ Generally you want to keep your local develop branch as a close mirror of the up
 
 When you want to share some work with the upstream maintainers :
 * you branch off master, create a feature branch 
-
-`git checkout -b feature-x`
-
+  * `git checkout -b feature-x`
 * some work and some commits happen
 * some time passes
 * rebase instead then merge to make sure the upstream has a clean set of commits (ideally one) to evaluate:
