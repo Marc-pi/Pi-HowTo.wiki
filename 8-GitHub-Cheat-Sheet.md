@@ -34,9 +34,11 @@ your goal is to follow up changes across repos, and apply them when needed after
 
 `git checkout develop`
 
-* Rewrite your develop branch so that any commits of yours that aren't already in upstream/develop are replayed on top of that other branch. This rewrite the history of your master branch. If you don't want to rewrite the history of your master branch (for example because other people may have cloned it) then you should replace the last command with `git merge upstream/develop`
+* Rewrite your develop branch so that any commits of yours that aren't already in upstream/develop are replayed on top of that other branch. This rewrite the history of your master branch. 
 
 `git rebase upstream/develop`
+
+NB : If you don't want to rewrite the history of your master branch (for example because other people may have cloned it) then you should replace the last command with `git merge upstream/develop`
 
  * Force the push in order to push it to your own forked repository on GitHub
 
