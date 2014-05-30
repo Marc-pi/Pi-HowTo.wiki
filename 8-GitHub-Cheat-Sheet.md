@@ -2,6 +2,8 @@
 
 `git remote add upstream https://github.com/pi-engine/pi.git` # Assigns the original repo to a remote called "upstream" = create a shortcut
 
+
+
 **How to sync the upstream with my fork ?**
 
 `git fetch upstream` # grabs the branch changes from the source project repo not present in your fork repository, without modifying your local files. Allows you to review first.
@@ -12,6 +14,8 @@
 
 To know more [GitHub Help /working with upstream](https://help.github.com/categories/18/articles)
 
+
+
 **How to fix my upstream that does not work anymore ?**
 
 In most cases, it's because you deleted your fork. Upstreams are not deleted when deleting forks, you have to Reset it.
@@ -20,13 +24,17 @@ In most cases, it's because you deleted your fork. Upstreams are not deleted whe
 
 `git remote set-url upstream [YOUR URL]` : set the upstream url (source project repository) again 
 
-**what are upstream, origin, local ?**
+
+
+**What are upstream, origin, local ?**
 
 * upstream : the original project repo on github `https://github.com/pi-engine/pi' = master files
 * origin : your forked repo on github `https://github.com/<your-account>/pi` = forked files
 * local : your clone of your forked repo, on your laptop/desktop = working files
 
 your goal is to follow up changes across repos, and apply them when needed after validation, to be up to date.
+
+
 
 **What is a rebase ?**
 
@@ -47,6 +55,8 @@ NB : If you don't want to rewrite the history of your master branch (for example
 
 Rather than having to rebase your own master branch to ensure you are starting with clean state, you should probably work on a separate branch and make a pull request from that. This keeps your master clean for any future merges and it stops you from having to rewrite history with -f which messes up everyone that could have cloned your version. Rewriting history of shared repositories and branches is something you should NEVER do.
 
+
+
 **What is squash command?**
 Often you commit several commits to your forked repo. Before pulling a request to origin, you want to group commits per subjects into well-labelled commits.
 
@@ -63,16 +73,24 @@ Often you commit several commits to your forked repo. Before pulling a request t
 * save/quit : text editor will ask for description
 * save/quit again
 
+
+
 **How to make a pull request?** 
 * `git push origin newfeature` : push your branch code to your fork (this is normally made by your GitHub tool)
 * you can create it directly from github.com from your fork (NB you can play with `switching the base` to make a Pull Request from your fork to origin , or from the origin to your fork)
 
+
+
 **How to select what commit i add in a pull request?**
+
+
 
 **How to update an open Pull Request ?**
 
 If the Pull Request is still opened, you can update it buy simply creating another pull request, it will add your commits to to existing open pull request.
 In most case, the team accepts your pull request except few commits. You just have to fix or to revert and create a new pull request, that will update automatically the opened existing pull request.
+
+
 
 **How to work with branches ?**
 
@@ -102,8 +120,6 @@ When you want to share some work with the upstream maintainers :
   * Create a new branch altogether with the updates from you and the upstream.
   * merge the updates from upstream in your local branch which will record a merge commit. This will clutter the upstream repository.
   * (preferable)Rebase your local branch on top of the updates from upstream and do a force push onto your remote branch: `git push -f origin feature-x`
-
-
 
 
 
