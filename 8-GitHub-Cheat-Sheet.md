@@ -98,7 +98,7 @@ Switch off of the 'master' branch and onto a different branch for your new featu
 
 * Make a new branch  : `git branch newfeature`
 * Switch to it : `git checkout newfeature`
-(* simplified command : `git checkout -b newfeature`)
+* (simplified command : `git checkout -b newfeature`) : creates and switch with one line
 
 NB : to Confirm you're in this branch  : `git branch`. 
 
