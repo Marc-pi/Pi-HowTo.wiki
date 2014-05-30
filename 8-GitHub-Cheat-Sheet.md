@@ -41,7 +41,7 @@ In most case, the team accepts your pull request except few commits. You just ha
 
 `git checkout develop`
 
-* Rewrite your develop branch so that any commits of yours that aren't already in upstream/develop are replayed on top of that other branch. This rewrite the history of your master branch.
+* Rewrite your develop branch so that any commits of yours that aren't already in upstream/develop are replayed on top of that other branch. This rewrite the history of your master branch. If you don't want to rewrite the history of your master branch (for example because other people may have cloned it) then you should replace the last command with `git merge upstream/master`
 
 `git rebase upstream/develop`
 
@@ -49,6 +49,7 @@ In most case, the team accepts your pull request except few commits. You just ha
 
 `git push -f origin master`
 
+Rather than having to rebase your own master branch to ensure you are starting with clean state, you should probably work on a separate branch and make a pull request from that. This keeps your master clean for any future merges and it stops you from having to rewrite history with -f which messes up everyone that could have cloned your version.
 
 **How to ** 
 
