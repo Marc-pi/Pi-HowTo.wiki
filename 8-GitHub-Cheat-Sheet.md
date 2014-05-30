@@ -45,6 +45,11 @@ In most case, the team accepts your pull request except few commits. You just ha
 
 `git rebase upstream/develop`
 
+ * Force the push in order to push it to your own forked repository on GitHub
+
+`git push -f origin master`
+
+
 **How to ** 
 
 
