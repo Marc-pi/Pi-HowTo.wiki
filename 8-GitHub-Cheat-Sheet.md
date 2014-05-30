@@ -58,21 +58,17 @@ Switch off of the 'master' branch and onto a different branch for your new featu
 
 Generally you want to keep your local develop branch as a close mirror of the upstream develop and execute any work in feature branches (that might become pull requests later).
 
-When you want to share some work with the upstream maintainers you branch off master, create a feature branch and when you’re satisfied you push it to your remote repository.
-In your feature-branch, you can also use rebase instead then merge to make sure the upstream has a clean set of commits (ideally one) to evaluate:
-	
+When you want to share some work with the upstream maintainers :
+* you branch off master, create a feature branch 
 `git checkout -b feature-x`
-
-#some work and some commits happen
-#some time passes
-
+* some work and some commits happen
+* some time passes
+* rebase instead then merge to make sure the upstream has a clean set of commits (ideally one) to evaluate:
 `git fetch upstream`
 `git rebase upstream/master`
-
+* when you’re satisfied you push it to your remote repository. 
 If you need to squash a few commits into one you can use the awesome rebase interactive at this point.
-
 After the above, publish your work in your remote fork with a simple push:
-
 `git push origin feature-x`
 
 
