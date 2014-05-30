@@ -30,13 +30,12 @@ your goal is to follow up changes across repos, and apply them when needed after
 
 **What is a rebase ?**
 
-If there are any commits on the destination branch that aren't on your feature branch then you should rebase to avoid a merge commit. You can check for such commits using `git log ..upstream/develop`
-
-* Make sure that you're on your develop branch:
-
-`git checkout develop`
-
-* Rewrite your develop branch so that any commits of yours that aren't already in upstream/develop are replayed on top of that other branch. This rewrite the history of your develop branch. This replays your commits on top of the new commits from the destination branch so that the merge can be a 'fast-forward'.
+If there are any commits on the destination branch that aren't on your feature branch then you should rebase to avoid a merge commit. 
+* You can check for such commits using `git log ..upstream/develop`
+* Make sure that you're on your develop branch: `git checkout develop`
+* Rewrite your develop branch so that any commits of yours that aren't already in upstream/develop are replayed on top of that other branch. 
+  * This rewrite the history of your develop branch. 
+  * This replays your commits on top of the new commits from the destination branch so that the merge can be a 'fast-forward'.
 
 `git rebase upstream/develop`
 
