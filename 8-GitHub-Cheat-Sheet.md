@@ -1,10 +1,3 @@
-**what are upstream, origin, local ?**
-
-* upstream : the original project repo on github `https://github.com/pi-engine/pi' = master files
-* origin : your forked repo on github `https://github.com/<your-account>/pi` = copy files
-* local : your clone of your forked repo, on your laptop/desktop = working files
-
-your goal is to follow up changes across repos, and apply them when needed after validation, to be up to date.
 
 **How to sync my fork with source project ?**
 
@@ -26,6 +19,14 @@ In most cases, it's because you deleted your fork. Upstreams are not deleted whe
 `git remote -v` : list all remotes urls for origin and master, for each fetch and pull methods
 
 `git remote set-url upstream [YOUR URL]` : set the upstream url (source project repository) again 
+
+**what are upstream, origin, local ?**
+
+* upstream : the original project repo on github `https://github.com/pi-engine/pi' = master files
+* origin : your forked repo on github `https://github.com/<your-account>/pi` = copy files
+* local : your clone of your forked repo, on your laptop/desktop = working files
+
+your goal is to follow up changes across repos, and apply them when needed after validation, to be up to date.
 
 **How to select what commit i add in a pull request?**
 
