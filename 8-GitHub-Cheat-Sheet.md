@@ -4,9 +4,9 @@
 
 **How to sync the upstream with my fork ?**
 
-`git fetch upstream` # Pulls in changes from the source project repo not present in your fork repository, without modifying your local files. Allows you to review first.
+`git fetch upstream` # grabs the branch changes from the source project repo not present in your fork repository, without modifying your local files. Allows you to review first.
 
-`git fetch upstream --tags` #If the project has tags that have not merged to master
+`git fetch upstream --tags` #If the project has tags that have not merged to your develop
 
 `git merge upstream/develop` # merge fetched [develop] branch changes into your forked repo.
 
