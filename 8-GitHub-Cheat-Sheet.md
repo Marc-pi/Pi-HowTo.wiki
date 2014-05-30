@@ -1,7 +1,8 @@
 **what is upstream, origin ?**
 
-* upstream : the original project repo on github (Pi-engine)
-* origin : your forked repo on github
+* upstream : the original project repo on github `https://github.com/pi-engine/pi'
+* origin : your forked repo on github `https://github.com/<your-account>/pi`
+* local : your clone of your forked repo, on your laptop/desktop = working files
 
 **How to sync my fork with source project ?**
 
