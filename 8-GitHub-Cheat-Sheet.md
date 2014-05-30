@@ -5,9 +5,10 @@
 **How to sync the upstream with my fork ?**
 
 `git fetch upstream` # Pulls in changes from the source project repo not present in your fork repository, without modifying your local files. Allows you to review first.
+
 `git fetch upstream --tags` #If the project has tags that have not merged to master
 
-`git merge upstream/develop` # merge fetched changes into your local working files.
+`git merge upstream/develop` # merge fetched [develop] branch changes into your forked repo.
 
 To know more [GitHub Help /working with upstream](https://help.github.com/categories/18/articles)
 
@@ -40,7 +41,7 @@ In most case, the team accepts your pull request except few commits. You just ha
 
 `git checkout develop`
 
-* Rewrite your develop branch so that any commits of yours that aren't already in upstream/develop are replayed on top of that other branch:
+* Rewrite your develop branch so that any commits of yours that aren't already in upstream/develop are replayed on top of that other branch. This rewrite the history of your master branch.
 
 `git rebase upstream/develop`
 
