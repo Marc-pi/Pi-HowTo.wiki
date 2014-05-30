@@ -69,7 +69,7 @@ Often you commit several commits to your forked repo. Before pulling a request t
 * save/quit again
 
 **How to make a pull request?** 
-* you can create it directly from github.com from your fork. you can play `switching the base`
+* you can create it directly from github.com from your fork (NB you can play with `switching the base` to make a Pull Request from your fork to origin , or from the origin to your fork)
 * `git push origin newfeature` then finish things online on github.com
 **How to select what commit i add in a pull request?**
 
