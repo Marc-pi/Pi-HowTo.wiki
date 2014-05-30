@@ -1,3 +1,8 @@
+** what is upstream, origin ? **
+
+upstream : the original project repo on github (Pi-engine)
+origin : your forked repo on github
+
 **How to sync my fork with source project ?**
 
 `git remote add upstream https://github.com/pi-engine/pi.git` # Assigns the original repo to a remote called "upstream"
