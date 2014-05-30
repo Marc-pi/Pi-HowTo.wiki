@@ -115,7 +115,7 @@ When you want to share some work with the upstream maintainers :
   * If you need to squash a few commits into one you can use the awesome rebase interactive at this point.
   * After the above, publish your work in your remote fork with a simple push: 
        * `git push origin feature-x`
-
+* Then you generate a pull request to the source project
 * You get some feedback from the upstream maintainers. You have a few options if you have to update your remote branch feature-x after you published it. There are few options : 
   * Create a new branch altogether with the updates from you and the upstream.
   * merge the updates from upstream in your local branch which will record a merge commit. This will clutter the upstream repository.
