@@ -28,13 +28,6 @@ In most cases, it's because you deleted your fork. Upstreams are not deleted whe
 
 your goal is to follow up changes across repos, and apply them when needed after validation, to be up to date.
 
-**How to select what commit i add in a pull request?**
-
-**How to update an open Pull Request ?**
-
-If the Pull Request is still opened, you can update it buy simply creating another pull request, it will add your commits to to existing open pull request.
-In most case, the team accepts your pull request except few commits. You just have to fix or to revert and create a new pull request, that will update automatically the opened existing pull request.
-
 **What is a rebase ?**
 
 * Make sure that you're on your master branch:
@@ -75,7 +68,19 @@ Often you commit several commits to your forked repo. Before pulling a request t
 * save/quit : text editor will ask for description
 * save/quit again
 
-**How to ** 
+**How to make a pull request?** 
+
+`git push origin newfeature` then finish things online on github.com
+
+**How to select what commit i add in a pull request?**
+
+**How to update an open Pull Request ?**
+
+If the Pull Request is still opened, you can update it buy simply creating another pull request, it will add your commits to to existing open pull request.
+In most case, the team accepts your pull request except few commits. You just have to fix or to revert and create a new pull request, that will update automatically the opened existing pull request.
+
+
+
 
 
 ## Other good resources
