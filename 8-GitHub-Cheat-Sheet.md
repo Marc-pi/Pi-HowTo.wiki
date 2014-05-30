@@ -23,7 +23,7 @@ In most cases, it's because you deleted your fork. Upstreams are not deleted whe
 **what are upstream, origin, local ?**
 
 * upstream : the original project repo on github `https://github.com/pi-engine/pi' = master files
-* origin : your forked repo on github `https://github.com/<your-account>/pi` = copy files
+* origin : your forked repo on github `https://github.com/<your-account>/pi` = forked files
 * local : your clone of your forked repo, on your laptop/desktop = working files
 
 your goal is to follow up changes across repos, and apply them when needed after validation, to be up to date.
@@ -58,6 +58,22 @@ Switch off of the 'master' branch and onto a different branch for your new featu
 * Make a new branch  : `git branch newfeature`
 * Switch to it : `git checkout newfeature`
 * to Confirm you're in this branch  : `git branch`. 
+
+**What is squash command?**
+Often you commit several commits to your forked repo. Before pulling a request to origin, you want to group commits per subjects into well-labelled commits.
+
+* list all commits made : `git log`
+* squash the last 3 commits into one : `git rebase -i HEAD~3` (make an interactive rebase) 
+* this will list the latest 3 commits in text editor
+**  pick df94881 commit1 
+**  pick a7323e5 commit1 
+**  pick 3ead26f commit1
+*  change to
+**  pick df94881 commit1 
+**  squash a7323e5 commit1 
+**  squash 3ead26f commit1
+* save/quit : text editor will ask for description
+* save/quit again
 
 **How to ** 
 
