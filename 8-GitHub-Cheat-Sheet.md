@@ -84,20 +84,17 @@ Often you commit several commits to your forked repo. Before pulling a request t
 
 **How to select what commit i add in a pull request?**
 
-
-**How to update an open Pull Request ?**
-
-If the Pull Request is still opened, you can update it buy simply creating another pull request, it will add your commits to to existing open pull request.
-In most case, the team accepts your pull request except few commits. You just have to fix or to revert and create a new pull request, that will update automatically the opened existing pull request.
-
-**What is cherry-pick ?**
-It permits to select commits to add into a branch
+You need to create a branch and then select the commits to add into that new branch
 
 * `git fetch upstream` //get the latest changes from the original repo
 * `git checkout -b my_new_feature upstream/develop` //create a new branch, starting from the master in the original repo
 * `git cherry-pick WHATEVER_COMMIT_ID_I_WANT` //select the commit I want and add it to this new branch
 * `git push origin my_new_feature` //push the new branch to my fork
 
+**How to update an open Pull Request ?**
+
+If the Pull Request is still opened, you can update it buy simply creating another pull request, it will add your commits to to existing open pull request.
+In most case, the team accepts your pull request except few commits. You just have to fix or to revert and create a new pull request, that will update automatically the opened existing pull request.
 
 **How to work with branches ?**
 
