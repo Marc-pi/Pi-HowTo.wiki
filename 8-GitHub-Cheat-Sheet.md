@@ -10,7 +10,9 @@
 
 `git fetch upstream --tags` #If the project has tags that have not merged to your develop
 
-`git merge upstream/develop` # merge fetched [develop] branch changes into your forked repo.
+`git checkout develop` //checkout your develop branch
+`git merge upstream/develop` # merge fetched changes from the develop branch of upstream into the branck you checked out (develop i.e. your forked repo).
+`git push origin develop` //if you want to push your updated develop into origin
 
 To know more [GitHub Help /working with upstream](https://help.github.com/categories/18/articles)
 
@@ -88,7 +90,14 @@ Often you commit several commits to your forked repo. Before pulling a request t
 If the Pull Request is still opened, you can update it buy simply creating another pull request, it will add your commits to to existing open pull request.
 In most case, the team accepts your pull request except few commits. You just have to fix or to revert and create a new pull request, that will update automatically the opened existing pull request.
 
-** What is cherry-pick ?**
+**What is cherry-pick ?**
+It permits to select commits to add into a branch
+
+* `git fetch upstream` //get the latest changes from the original repo
+* `git checkout -b my_new_feature upstream/develop` //create a new branch, starting from the master in the original repo
+* `git cherry-pick WHATEVER_COMMIT_ID_I_WANT` //select the commit I want and it to this new branch
+* `git push origin my_new_feature` //push the new branch to my fork
+
 
 **How to work with branches ?**
 
