@@ -77,8 +77,6 @@ Often you commit several commits to your forked repo. Before pulling a request t
 * `git log` to verify your changes
 * `git push -f` : force push to your fork repository
 
-Squashing can be usefull to merge 2 commits from a pulled but not merges Pull Request. Your pull request will be updated : it will contain a single commit, incorporating all changes previously split into several commits.
-
 NB Changing history on public repos is a bad thing
 Rewriting history and using git push -f on a branch that, potentially, someone else has already cloned is a bad thing - it causes the repository's history and that of the checkout to diverge.
 However, amending the history of your fork to correct the change you are proposing to be integrated into a repository - is a good thing. As such have no reservations squashing "noise" out of your pull requests.
@@ -99,12 +97,15 @@ You need to create a branch and then select the commits to add into that new bra
 
 **How to update an open Pull Request ?**
 
+* easy solution
 If the Pull Request is still opened, you can update it buy simply creating another pull request, it will add your commits to to existing open pull request.
 In most case, the team accepts your pull request except few commits. You just have to fix or to revert and create a new pull request, that will update automatically the opened existing pull request.
+* cleaner solution
+Squashing can be usefull to merge 2 commits from a pulled but not merged Pull Request. Your pull request will be updated with the squashed commit : it will contain a single commit, incorporating all changes previously split into several commits.
 
 **How to work with branches ?**
 
-Switch off of the 'master' branch and onto a different branch for your new feature. It's important to do this because you can only have onePull Requestper branch, so if you want to submit more than one fix, you'll need to have multiple branches.
+Switch off of the 'master' branch and onto a different branch for your new feature. It's important to do this because you can only have onePull Request per branch, so if you want to submit more than one fix, you'll need to have multiple branches.
 
 * Make a new branch  : `git branch newfeature`
 * Switch to it : `git checkout newfeature`
