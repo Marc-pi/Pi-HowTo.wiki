@@ -1,4 +1,3 @@
-# Pi Modules
 
 1. Where to download modules
 
