@@ -74,8 +74,14 @@ Often you commit several commits to your forked repo. Before pulling a request t
   * squash 3ead26f commit3
 * save/quit : text editor will ask for description
 * save/quit again
+* `git log` to verify your changes
+* `git push -f` : force push to your fork repository
 
+Squashing can be usefull to merge 2 commits from a pulled but not merges Pull Request. Your pull request will be updated : it will contain a single commit, incorporating all changes previously split into several commits.
 
+NB Changing history on public repos is a bad thing
+Rewriting history and using git push -f on a branch that, potentially, someone else has already cloned is a bad thing - it causes the repository's history and that of the checkout to diverge.
+However, amending the history of your fork to correct the change you are proposing to be integrated into a repository - is a good thing. As such have no reservations squashing "noise" out of your pull requests.
 
 **How to make a pull request?** 
 * `git push origin newfeature` : push your branch code to your fork (this is normally made by your GitHub tool)
@@ -134,6 +140,7 @@ When you want to share some work with the upstream maintainers :
 ## other tips
 * pull is a combination of the commands fetch and merge
 * sometimes it's quicker to delete his fork and commit again
+* you can only have one PR open per repository : so it's better to work with working branches
 
 ## Other good resources
 * [managing remotes](https://help.github.com/categories/18/articles)
