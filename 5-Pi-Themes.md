@@ -1,4 +1,3 @@
-# Pi Themes
 
 1. Where to download themes
 
