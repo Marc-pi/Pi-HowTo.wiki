@@ -115,7 +115,7 @@ When you want to share some work with the upstream maintainers :
 * some time passes
 * rebase (instead than merge) to make sure the upstream has a clean set of commits (ideally one) to evaluate:
   * `git fetch upstream`
-  * `git rebase upstream/master`
+  * `git rebase upstream/develop`
 
 * when you’re satisfied you push it to your remote repository. 
   * If you need to squash a few commits into one you can use the awesome rebase interactive at this point.
