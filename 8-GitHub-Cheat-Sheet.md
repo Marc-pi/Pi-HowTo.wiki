@@ -97,11 +97,15 @@ You need to create a branch and then select the commits to add into that new bra
 
 **How to update an open Pull Request ?**
 
-* easy solution
-If the Pull Request is still opened, you can update it buy simply creating another pull request, it will add your commits to to existing open pull request.
-In most case, the team accepts your pull request except few commits. You just have to fix or to revert and create a new pull request, that will update automatically the opened existing pull request.
-* cleaner solution
-Squashing can be usefull to merge 2 commits from a pulled but not merged Pull Request. Your pull request will be updated with the squashed commit : it will contain a single commit, incorporating all changes previously split into several commits.
+In most case, the team accepts your pull request except few commits.If the Pull Request is still opened :
+
+* easy solution : simply creating another pull request
+  * You just have to fix or to revert and create a new pull request, 
+  * that will update automatically the opened existing pull request. it will add your commits to to existing open pull request.
+* cleaner solution : squashing
+  * Squashing can be usefull to merge 2 commits from a pulled but not merged Pull Request. 
+  * Your pull request will be updated with the squashed commit
+  * It will contain a single commit, incorporating all changes previously split into several commits.
 
 **How to work with branches ?**
 
