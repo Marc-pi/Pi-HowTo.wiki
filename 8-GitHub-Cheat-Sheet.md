@@ -1,6 +1,6 @@
 **How to sync my fork with source project ?**
 
-`git remote add upstream https://github.com/pi-engine/pi.git` # Assigns the original repo to a remote called "upstream" = create a shortcut
+`git remote add upstream https://github.com/pi-engine/pi.git` # Assigns the original repo to a remote called "upstream" = creates a shortcut
 
 
 
