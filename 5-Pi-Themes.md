@@ -2,7 +2,7 @@
 
 1. Where to download themes
 
-* repository : https://github.com/pi-module
+* repository : https://github.com/pi-theme
 
 2. How to install a theme
 
