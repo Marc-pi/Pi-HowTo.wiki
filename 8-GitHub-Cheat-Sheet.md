@@ -30,7 +30,7 @@ In most cases, it's because you deleted your fork. Upstreams are not deleted whe
 
 **What are upstream, origin, local ?**
 
-* upstream : the original project repo on github `https://github.com/pi-engine/pi' = master files
+* upstream : the original project repo on github `https://github.com/pi-engine/pi' = source project files
 * origin : your forked repo on github `https://github.com/<your-account>/pi` = forked files
 * local : your clone of your forked repo, on your laptop/desktop = working files
 
