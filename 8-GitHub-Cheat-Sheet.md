@@ -139,11 +139,13 @@ When you want to share some work with the upstream maintainers :
   * (preferable)Rebase your local branch on top of the updates from upstream and do a force push onto your remote branch: `git push -f origin feature-x`
 
 **How to delete a branch?**
-* you can do directly from GitHub tool
-* or use the command line `git branch -d newfeature` (or `git branch -D newfeature` to force deletion)
-  * in this case, you will have a warning : "warning: deleting branch that has been merges to , but not yet merged to HEAD"
-  * so you have to delete also this branch in origin `git push --delete origin newfeature` or `git push origin :newfeature` (notice the blank position on the left of the : )
-  * you need also to Prune the obsolete local remote-tracking branch origin/newfeature
+* you can do directly from GitHub tool and from github.com
+* for sure you will need the command line 
+  * STEP 1 delete the local branch `git branch -d newfeature` (or `git branch -D newfeature` to force deletion)
+  * STEP 2 : delete the remote branch
+     * in this case, you will have a warning : "warning: deleting branch that has been merges to , but not yet merged to HEAD", so you have to delete also this branch in origin 
+     * `git push --delete origin newfeature` or `git push origin :newfeature` (notice the blank position on the left of the : )
+  * STEP 3 : you need also to Prune the obsolete local remote-tracking branch origin/newfeature
       * `git fetch origin --prune` will automatically delete any local remote-tracking branches of remote branches that no longer exist on the remote
 
 
