@@ -141,7 +141,7 @@ When you want to share some work with the upstream maintainers :
 **How to delete a branch?**
 * you can do directly from GitHub tool and from github.com
 * for sure you will need the command line 
-  * STEP 1 delete the local branch `git branch -d newfeature` (or `git branch -D newfeature` to force deletion)
+  * STEP 1 delete the local branch `git branch -d newfeature` (or `git branch -D newfeature` to force deletion if your newfeature branch hasn't been merged yet)
   * STEP 2 : delete the remote branch
      * in this case, you will have a warning : "warning: deleting branch that has been merges to , but not yet merged to HEAD", so you have to delete also this branch in origin 
      * `git push --delete origin newfeature` or `git push origin :newfeature` (notice the blank position on the left of the : )
