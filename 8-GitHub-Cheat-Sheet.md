@@ -142,7 +142,7 @@ When you want to share some work with the upstream maintainers :
 * you can do directly from GitHub tool
 * or use the command line `git branch -d newfeature`
   * in this case, you will have a warning : "warning: deleting branch that has been merges to , but not yet merged to HEAD"
-  * so you have to delete also this branch in origin `git push --delete origin newfeature` or `git push origin :newfeature` (notice the blank position on the ledt of the : )
+  * so you have to delete also this branch in origin `git push --delete origin newfeature` or `git push origin :newfeature` (notice the blank position on the left of the : )
 
 
 ## other tips
