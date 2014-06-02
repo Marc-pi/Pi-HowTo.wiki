@@ -155,6 +155,11 @@ When you want to share some work with the upstream maintainers :
 * sometimes it's quicker to delete his fork and commit again
 * you can only have one PR open per repository : so it's better to work with working branches
 
+# Need something?
+* google search is your friend
+* stackoverflow is your friend
+* [O'Reilly Git Pocket guide](http://chimera.labs.oreilly.com/books/1230000000561)
+
 ## Other good resources
 * [managing remotes](https://help.github.com/categories/18/articles)
 * [collaborating](https://help.github.com/categories/63/articles)
