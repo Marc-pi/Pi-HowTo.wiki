@@ -106,10 +106,11 @@ In most case, the team accepts your pull request except few commits.If the Pull 
   * Squashing can be usefull to merge 2 commits from a pulled but not merged Pull Request. 
   * Your pull request will be updated with the squashed commit
   * It will contain a single commit, incorporating all changes previously split into several commits.
+* if you change your pull request branch locally to remove/change commits, you can then "force push" the branch and the pull request will update and use whatever commits you just pushed. `git push origin newfeature --force`
 
 **How to work with branches ?**
 
-Switch off of the 'master' branch and onto a different branch for your new feature. It's important to do this because you can only have onePull Request per branch, so if you want to submit more than one fix, you'll need to have multiple branches.
+Switch off of the 'master' branch and onto a different branch for your new feature. It's important to do this because you can only have one Pull Request per branch, so if you want to submit more than one fix, you'll need to have multiple branches.
 
 * Make a new branch  : `git branch newfeature`
 * Switch to it : `git checkout newfeature`
