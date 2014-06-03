@@ -22,7 +22,7 @@ To know more [GitHub Help /working with upstream](https://help.github.com/catego
 
 In most cases, it's because you deleted your fork. Upstreams are not deleted when deleting forks, you have to Reset it.
 
-`git remote -v` : list all remotes urls for origin and master, for each fetch and pull methods
+`git remote -v` : list all remotes urls for origin and upstream, for each fetch and pull methods
 
 `git remote set-url upstream [YOUR URL]` : set the upstream url (source project repository) again 
 
