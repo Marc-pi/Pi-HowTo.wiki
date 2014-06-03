@@ -86,7 +86,7 @@ However, amending the history of your fork to correct the change you are proposi
 * you can create it directly from github.com from your fork (NB you can play with `switching the base` to make a Pull Request from your fork to origin , or from the origin to your fork)
 
 
-**How to select what commit i add in a pull request?**
+**How to select what commit i add in a pull request (cherry-picking)?**
 
 You need to create a branch and then select the commits to add into that new branch
 
@@ -106,7 +106,7 @@ In most case, the team accepts your pull request except few commits.If the Pull 
   * Squashing can be usefull to merge 2 commits from a pulled but not merged Pull Request. 
   * Your pull request will be updated with the squashed commit
   * It will contain a single commit, incorporating all changes previously split into several commits.
-* if you change your pull request branch locally to remove/change commits, you can then "force push" the branch and the pull request will update and use whatever commits you just pushed. `git push origin newfeature --force`
+* another solution : if you change your pull request branch locally to remove/change commits, you can then "force push" the branch and the pull request will update and use whatever commits you just pushed. `git push origin newfeature --force`
 
 **How to work with branches ?**
 
@@ -135,9 +135,9 @@ When you want to share some work with the upstream maintainers :
        * `git push origin feature-x`
 * Then you generate a pull request to the source project
 * You get some feedback from the upstream maintainers. You have a few options if you have to update your remote branch feature-x after you published it. There are few options : 
-  * Create a new branch altogether with the updates from you and the upstream.
-  * merge the updates from upstream in your local branch which will record a merge commit. This will clutter the upstream repository.
-  * (preferable)Rebase your local branch on top of the updates from upstream and do a force push onto your remote branch: `git push -f origin feature-x`
+  * Option 1: Create a new branch altogether with the updates from you and the upstream.
+  * Option 2 : merge the updates from upstream in your local branch which will record a merge commit. This will clutter the upstream repository.
+  * Option 1(preferable) : Rebase your local branch on top of the updates from upstream and do a force push onto your remote branch: `git push -f origin feature-x`
 
 **How to delete a branch?**
 * you can do directly from GitHub tool and from github.com
