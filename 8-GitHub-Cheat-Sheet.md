@@ -82,8 +82,8 @@ Rewriting history and using git push -f on a branch that, potentially, someone e
 However, amending the history of your fork to correct the change you are proposing to be integrated into a repository - is a good thing. As such have no reservations squashing "noise" out of your pull requests.
 
 **How to make a pull request?** 
-* `git push origin newfeature` : push your branch code to your fork (this is normally made by your GitHub tool)
-* you can create it directly from github.com from your fork (NB you can play with `switching the base` to make a Pull Request from your fork to origin , or from the origin to your fork)
+* STEP 1 : `git push origin newfeature` : push your branch code to your fork (this is normally made by your GitHub tool)
+* STEP 2 : you can create it directly from github.com from your fork (NB you can play with `switching the base` to make a Pull Request from your fork to origin , or from the origin to your fork)
 
 
 **How to select what commit i add in a pull request (cherry-picking)?**
