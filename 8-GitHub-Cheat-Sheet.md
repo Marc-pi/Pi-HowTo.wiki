@@ -149,7 +149,9 @@ When you want to share some work with the upstream maintainers :
   * STEP 3 : you need also to Prune the obsolete local remote-tracking branch origin/newfeature
       * `git fetch origin --prune` will automatically delete any local remote-tracking branches of remote branches that no longer exist on the remote
 
-
+How to update working branch with upstream
+* checkout to your branch
+* it will be told to you that you need a `git pull` and it will fast-forward the code
 
 ## other tips
 * pull is a combination of the commands fetch and merge
