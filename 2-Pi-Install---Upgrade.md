@@ -17,12 +17,13 @@
 
 **How to personalize your website**
 Now that your Pi Website is running, you need to 
-* check / clean user accounts
+* check / clean default user accounts
+* set system module configs
 * install a theme
-* install modules
+* install modules and set their configs
 * setup blocks and widgets to dress up your pages, starting with the homepage
 * add the first contents
-* set your cache
+* enjoy !
 
-**How to uprade Pi-Engine**
+**How to upgrade Pi-Engine**
 
