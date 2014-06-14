@@ -1,6 +1,8 @@
 # Pi Install
-1. How to install Pi-Engine
 
+**How to install Pi-Engine?**
+
+* please check if your hosting meets the Pi technical Requirements
 * first upload the content of Pi-Engine code 
   * /www directory into your webroot
   * /lib, /var, /usr directories outside the webroot (for security considerations it is highly recommended to put those directories outside your webroot).
@@ -13,5 +15,5 @@
   * add chmod 444 on www/boot.php and www/.htaccess
 * if your forget this latest step, you'll have reminders in the admin dashboard
 
-2. How to uprade Pi-Engine
+**How to uprade Pi-Engine**
 
