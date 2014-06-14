@@ -3,7 +3,7 @@
 
 * first upload the content of Pi-Engine code 
   * /www directory into your webroot
-  * /lib, /var, /usr directories outside the webroot.
+  * /lib, /var, /usr directories outside the webroot (for security considerations it is highly recommended to put those directories outside your webroot).
 * go your www/index.php, it will detect the need of an install in case it is not done
 * run the setup wizard. don't forget to choose the right cache system, according to the cache lib available on your hosting
 * at the end, don't forget to secure your installation
