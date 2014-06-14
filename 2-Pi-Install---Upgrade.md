@@ -15,6 +15,7 @@
   * add chmod 444 on www/boot.php and www/.htaccess
 * if your forget this latest step, you'll have reminders in the admin dashboard
 
+**How to personalize your website**
 Now that your Pi Website is running, you need to 
 * check / clean user accounts
 * install a theme
