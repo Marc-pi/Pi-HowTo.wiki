@@ -8,7 +8,7 @@
 * run the setup wizard. don't forget to choose the right cache system, according to the cache lib available on your hosting
 * at the end, don't forget to secure your installation
    * delete /setup
-   * add chmod 444 on www/boot.php and www/.htacces
+   * add chmod 444 on www/boot.php and www/.htaccess
 * if your forget this latest step, you'll have reminders in the admin dashboard
 
 2. How to uprade Pi-Engine
