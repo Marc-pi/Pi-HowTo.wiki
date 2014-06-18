@@ -44,7 +44,7 @@ RewriteRule ^check.html$ confirmed.html
 **How to install on EasyPHP?**
 
 * if you make use of alias (to locate your DocumentRoot outside the standard path), you have to add in your
-Pi www/.htaccess one additional line below the RewriteEngine On directive
+Pi www/.htaccess one additional line below the `RewriteEngine On` directive
 
 ````
 # Enable runtime rewriting engine
