@@ -1,0 +1,56 @@
+
+** How to be sure Mode_Rewrite works?**
+
+* check the PHP settings with a phpinfo() function within a php file
+* if ok and you still have issues, check if your rewrite works really : we will use an easy rewritte rule within an .htaccess file
+  * Create a first file check.html
+
+````
+<html>
+   <head>
+      <title>Check Start Page</title>
+   </head>
+   <body>
+      <p>
+         This is the starting check page
+      </p>
+   </body>
+</html>
+````
+
+  * Create a second file named confirmed.html
+
+````
+<html>
+   <head>
+      <title>Pi Engine - Confirm Page</title>
+   </head>
+   <body>
+      <p>
+         Mod_rewrite works on your server.
+      </p>
+   </body>
+</html>
+````
+
+  * Add in your .htaccess
+````
+RewriteRule ^check.html$ confirmed.html
+````
+
+* if your rewrite works, you have a rewrite rule / path issue
+
+
+
+** How to install on EasyPHP?**
+
+* if you make use of alias (to locate your DocumentRoot outside the standard path), you have to add in your
+Pi www/.htaccess one additional line below the RewriteEngine On directive
+
+````
+# Enable runtime rewriting engine
+RewriteEngine On
+RewriteBase /Easyphp/www
+````
+
+* you can check the rewrite works on puting the above test within the www/ Pi directory 
