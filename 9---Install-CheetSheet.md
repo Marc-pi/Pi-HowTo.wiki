@@ -1,4 +1,5 @@
 **How to be sure Mode_Rewrite works?**
+
 You run the install but after trying to connect you get 404 errors. Most of the case it is because you have rewrite engine issue. Mod Rewrite is an Apache directive.
 
 * check if Mod_Rewrite is installed on you server with a phpinfo() function within a php file
