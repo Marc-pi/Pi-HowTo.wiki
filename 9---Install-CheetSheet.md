@@ -17,7 +17,7 @@ You run the install but after trying to connect you get 404 errors. Most of the 
    </body>
 </html>
 ````
-   * Create a second file named confirmed.html
+  * Create a second file named confirmed.html
 ````
 <html>
    <head>
@@ -30,7 +30,7 @@ You run the install but after trying to connect you get 404 errors. Most of the 
    </body>
 </html>
 ````
-   * Add in your .htaccess
+  * Add in your .htaccess
 ````
 RewriteRule ^check.html$ confirmed.html
 ````
