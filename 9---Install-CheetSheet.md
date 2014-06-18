@@ -19,7 +19,7 @@ You run the install but after trying to connect you get 404 errors. Most of the 
 </html>
 ````
 
-  * Create a second file named confirmed.html
+   * Create a second file named confirmed.html
 
 ````
 <html>
@@ -34,12 +34,13 @@ You run the install but after trying to connect you get 404 errors. Most of the 
 </html>
 ````
 
-  * Add in your .htaccess
+   * Add in your .htaccess
+
 ````
 RewriteRule ^check.html$ confirmed.html
 ````
 
-* if your rewrite works, you have a rewrite rule / path issue
+   * if the little test works, you can be sure rewrite mod works, and that your issue comes from a rewrite rule / path issue
 
 
 
