@@ -1,5 +1,4 @@
-
-** How to be sure Mode_Rewrite works?**
+**How to be sure Mode_Rewrite works?**
 
 * check the PHP settings with a phpinfo() function within a php file
 * if ok and you still have issues, check if your rewrite works really : we will use an easy rewritte rule within an .htaccess file
@@ -42,7 +41,7 @@ RewriteRule ^check.html$ confirmed.html
 
 
 
-** How to install on EasyPHP?**
+**How to install on EasyPHP?**
 
 * if you make use of alias (to locate your DocumentRoot outside the standard path), you have to add in your
 Pi www/.htaccess one additional line below the RewriteEngine On directive
