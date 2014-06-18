@@ -4,6 +4,7 @@ You run the install but after trying to connect you get 404 errors. Most of the 
 
 * check if Mod_Rewrite is installed on you server with a phpinfo() function within a php file
 * if ok and you still have issues, check if your rewrite works really : we will use an easy rewritte rule within an .htaccess file
+
   * Create a first file check.html
 ````
 <html>
