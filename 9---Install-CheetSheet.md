@@ -1,3 +1,7 @@
+
+Pi Engine requires mod_rewrite to work on your environment.
+If you don't see after install at the right corner login/register links (or try to connect but you get a blank page with 404/403), you have a rewrite issue.
+
 **How to install on EasyPHP?**
 
 * if you make use of alias (to locate your DocumentRoot outside the standard path), you have to add in your
