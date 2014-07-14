@@ -14,12 +14,13 @@ RewriteBase /Easyphp/www
 
 **How to install on ZendServer?**
 
+* install Zend Server on custom mode, and add in install mysql DB
 * don't forget to activate override in C:\Program Files (x86)\Zend\Apache2\conf\fhttpd.conf in your Directory directive : `AllowOverride All`
 * change also your Document root path, so to not loose your work after a windows install and ease backups
 * restart your webserver from ZendServer console
 
 NB : to be able to change httpd.conf under windows, open the file with your TextEditor opened with "Run as Administrator"
-
+NB2 : install phpmyadmin front Zend console also
 
 **How to be sure Mode_Rewrite works?**
 
