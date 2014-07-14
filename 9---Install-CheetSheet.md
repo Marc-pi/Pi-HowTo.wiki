@@ -17,6 +17,7 @@ RewriteBase /Easyphp/www
 * install Zend Server on custom mode, and add in install mysql DB
 * don't forget to activate override in C:\Program Files (x86)\Zend\Apache2\conf\fhttpd.conf in your Directory directive : `AllowOverride All`
 * change also your Document root path, so to not loose your work after a windows install and ease backups
+this need to be done in 2 directives `DocumentRoot "C:\Program Files (x86)\Zend\Apache2/htdocs` and just below in `<Directory "C:\Program Files (x86)\Zend\Apache2/htdocs">`
 * restart your webserver from ZendServer console
 
 NB : to be able to change httpd.conf under windows, open the file with your TextEditor opened with "Run as Administrator"
