@@ -20,7 +20,7 @@ RewriteBase /Easyphp/www
 * restart your webserver from ZendServer console
 
 NB : to be able to change httpd.conf under windows, open the file with your TextEditor opened with "Run as Administrator"
-NB2 : install phpmyadmin front Zend console also
+NB2 : install phpmyadmin front Zend console also. default account login/pass is root / blank
 
 **How to be sure Mode_Rewrite works?**
 
