@@ -21,7 +21,7 @@ this need to be done in 2 directives `DocumentRoot "C:\Program Files (x86)\Zend\
 * restart your webserver from ZendServer console
 
 NB : to be able to change httpd.conf under windows, open the file with your TextEditor opened with "Run as Administrator"
-NB2 : install phpmyadmin front Zend console also on vhost (to not erase your document root). default account login/pass is root / blank
+NB2 : install phpmyadmin front Zend console also on vhost (to not erase your document root). default account login/pass is root / blank. Don't forget to define the path value to `phpmyadmin`, no need of a vhost. Create a base Pi to welcome Pi-Engine.
 
 **How to be sure Mode_Rewrite works?**
 
