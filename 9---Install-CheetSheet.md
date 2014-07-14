@@ -1,3 +1,25 @@
+**How to install on EasyPHP?**
+
+* if you make use of alias (to locate your DocumentRoot outside the standard path), you have to add in your
+Pi www/.htaccess one additional line below the `RewriteEngine On` directive
+
+````
+# Enable runtime rewriting engine
+RewriteEngine On
+RewriteBase /Easyphp/www
+````
+
+* you can check the rewrite works on puting the below test within the www/ Pi directory 
+
+
+**How to install on ZendServer?**
+
+* don't forget to activate override in apache httpd.conf in your Directory
+`AllowOverride All`
+* change also your Document root path
+* nb to be able to change httpd.conf under windows, open the file with your TextEditor opened with "Run as Administrator"
+
+
 **How to be sure Mode_Rewrite works?**
 
 You run the install but after trying to connect you get 404 errors. Most of the case it is because you have rewrite engine issue. Mod Rewrite is an Apache directive.
@@ -41,15 +63,3 @@ RewriteRule ^check.html$ confirmed.html
 
 
 
-**How to install on EasyPHP?**
-
-* if you make use of alias (to locate your DocumentRoot outside the standard path), you have to add in your
-Pi www/.htaccess one additional line below the `RewriteEngine On` directive
-
-````
-# Enable runtime rewriting engine
-RewriteEngine On
-RewriteBase /Easyphp/www
-````
-
-* you can check the rewrite works on puting the above test within the www/ Pi directory 
