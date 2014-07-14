@@ -14,10 +14,11 @@ RewriteBase /Easyphp/www
 
 **How to install on ZendServer?**
 
-* don't forget to activate override in apache httpd.conf in your Directory
-`AllowOverride All`
+* don't forget to activate override in C:\Program Files (x86)\Zend\Apache2\conf\fhttpd.conf in your Directory directive : `AllowOverride All`
 * change also your Document root path, so to not loose your work after a windows install and ease backups
-* nb to be able to change httpd.conf under windows, open the file with your TextEditor opened with "Run as Administrator"
+* restart your webserver from ZendServer console
+
+NB : to be able to change httpd.conf under windows, open the file with your TextEditor opened with "Run as Administrator"
 
 
 **How to be sure Mode_Rewrite works?**
