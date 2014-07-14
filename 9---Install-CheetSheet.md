@@ -16,7 +16,7 @@ RewriteBase /Easyphp/www
 
 * don't forget to activate override in apache httpd.conf in your Directory
 `AllowOverride All`
-* change also your Document root path
+* change also your Document root path, so to not loose your work after a windows install and ease backups
 * nb to be able to change httpd.conf under windows, open the file with your TextEditor opened with "Run as Administrator"
 
 
