@@ -26,5 +26,8 @@ Now that your Pi Website is running, you need to
 * add the first contents
 * enjoy !
 
-**How to upgrade Pi-Engine**
+# How to upgrade Pi-Engine
 
+**How to upgrade a theme**
+* upload your new theme in urs/theme/
+* update theme in system/theme admin
