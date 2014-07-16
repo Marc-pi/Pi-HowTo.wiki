@@ -29,5 +29,5 @@ Now that your Pi Website is running, you need to
 # How to upgrade Pi-Engine
 
 **How to upgrade a theme**
-* upload your new theme in urs/theme/
+* upload your new theme in usr/theme/
 * update theme in system/theme admin
