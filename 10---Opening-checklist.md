@@ -9,3 +9,4 @@
 * browser cache
 * gzip compression
 * PHPFM
+* CDN
