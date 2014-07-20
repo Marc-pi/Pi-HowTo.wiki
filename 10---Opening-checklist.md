@@ -10,3 +10,5 @@
 * gzip compression
 * PHPFM
 * CDN
+
+* final page load time
