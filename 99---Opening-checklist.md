@@ -1,6 +1,7 @@
 * other domains redirection to main
 * SEO htaccess
 * GWT / Analytics
+* Legal privacy declaration (CNIL)
 * Google Page Speed / gmetrix
 * css validators
 * mobile validation
