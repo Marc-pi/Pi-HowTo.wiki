@@ -1,18 +1,19 @@
-* favicon
-* choose editors
-* checkupgrades of components
-* other domains redirection to main
 * SEO htaccess
 * GWT / Analytics
+* checkupgrades of components
+* PHPFM
+===
+* site & module main title/description/keywords
+* favicon
+* choose editors
+* other domains redirection to main
 * Legal privacy declaration (CNIL)
 * Google Page Speed / gmetrix
 * css validators
 * mobile validation
-* site & module main title/description/keywords
 * image name
 * browser cache
 * gzip compression
-* PHPFM
 * CDN
 
 * final page load time
