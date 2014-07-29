@@ -11,7 +11,9 @@
 `git fetch upstream --tags` #If the project has tags that have not merged to your develop
 
 `git checkout develop` //checkout your develop branch
+
 `git merge upstream/develop` # merge fetched changes from the develop branch of upstream into the branck you checked out (develop i.e. your forked repo).
+
 `git push origin develop` //if you want to push your updated develop into origin
 
 To know more [GitHub Help /working with upstream](https://help.github.com/categories/18/articles)
