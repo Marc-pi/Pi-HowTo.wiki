@@ -2,7 +2,9 @@
 * GWT / Analytics
 * checkupgrades of components
 * PHPFM
+
 ===
+
 * site & module main title/description/keywords
 * favicon
 * choose editors
