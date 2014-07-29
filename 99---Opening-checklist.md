@@ -8,7 +8,7 @@
 * Google Page Speed / gmetrix
 * css validators
 * mobile validation
-* site title/description/keywords
+* site & module main title/description/keywords
 * image name
 * browser cache
 * gzip compression
