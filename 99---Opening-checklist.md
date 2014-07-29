@@ -1,4 +1,4 @@
-[] favicon
+* favicon
 * choose editors
 * checkupgrades of components
 * other domains redirection to main
