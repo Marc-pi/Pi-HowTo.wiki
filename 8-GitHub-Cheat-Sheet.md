@@ -12,7 +12,7 @@
 
 `git checkout develop` //checkout your develop branch
 
-`git merge upstream/develop` # merge fetched changes from the develop branch of upstream into the branck you checked out (develop i.e. your forked repo).
+`git merge upstream/<branch-name>` # merge fetched changes from the develop branch of upstream into the branch you checked out (develop i.e. your forked repo). So it becomes `git merge upstream/develop` in case of the develop branch.
 
 `git push origin develop` //if you want to push your updated develop into origin
 
