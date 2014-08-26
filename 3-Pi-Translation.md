@@ -32,3 +32,4 @@ To translate a new language :
 * once all done, upload, and don't forget to update all your modules to see your translation
 
 NB : Pi Engine gettext usages are documented in \usr\locale\README.md
+NB2 : don't forget to encode your mail templates under UFT8 (not ANSI)
