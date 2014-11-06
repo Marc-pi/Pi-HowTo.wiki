@@ -26,6 +26,19 @@ Now that your Pi Website is running, you need to
 * add the first contents
 * enjoy !
 
+# How to run Pi-Engine with SSL / Https
+
+* If you set your certificate before installing Pi, there is nothing to do. the installer will detect
+* if you installed Pi without SSL certificate, here is what you need to do
+   * edit /var/config/host.php : change Resource URIs ('www', 'upload', 'static') from http to https
+   * update your www/htaccess to add this rule
+
+```
+# Rewrite for SEO purpose, manage SSL
+RewriteCond %{SERVER_PORT} 80
+RewriteRule ^(.*)$ https://www.yoursite.com/$1 [R=301,L]
+```
+
 # How to upgrade Pi-Engine
 
 **How to upgrade a theme**
