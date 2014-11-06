@@ -31,7 +31,7 @@ Now that your Pi Website is running, you need to
 * If you set your certificate before installing Pi, there is nothing to do. the installer will detect
 * if you installed Pi without SSL certificate, here is what you need to do
    * edit /var/config/host.php : change Resource URIs ('www', 'upload', 'static') from http to https
-   * update your www/htaccess to add this rule
+   * update your www/htaccess to add this rule (redirect all http calls to https)
 
 ```
 # Rewrite for SEO purpose, manage SSL
