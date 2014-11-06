@@ -43,7 +43,6 @@ RewriteRule ^(.*)$ https://www.yoursite.com/$1 [R=301,L]
 * update your sitemaps, on GWT and in your robot.txt
 * robots are indexing both http and https version : to prevent your SEO ranking from duplicate content penality, you need to block indexation of http pages. For that purpose
    * update your htaccess like this
-
 ```
 # Rewrite for SEO purpose, manage SSL
 RewriteCond %{SERVER_PORT} 80
@@ -51,9 +50,7 @@ RewriteRule ^(.*)$ https://www.yoursite.com/$1 [R=301,L]
 RewriteRule ^robots.txt$ robots-https.txt [L]
 ```
   * Rename robots.txt to robots-https.txt 
-  
   * Add a new robots.txt with that content
-
 ```
 User-agent: *
 Disallow: /
