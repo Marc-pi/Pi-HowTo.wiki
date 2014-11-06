@@ -41,7 +41,25 @@ RewriteRule ^(.*)$ https://www.yoursite.com/$1 [R=301,L]
 * add https to your GWT, as if it were a new site : you will monitor both (http and non https) Google Warnings, to check how Google handles redirections and indexation.
 * update your GA : edit profile and change to https (unlike GWT, keep the same profile)
 * update your sitemaps, on GWT and in your robot.txt
-* xxxx
+* robots are indexing both http and https version : to prevent your SEO ranking from duplicate content penality, you need to block indexation of http pages. For that purpose
+   * update your htaccess like this
+
+```
+# Rewrite for SEO purpose, manage SSL
+RewriteCond %{SERVER_PORT} 80
+RewriteRule ^(.*)$ https://www.yoursite.com/$1 [R=301,L]
+RewriteRule ^robots.txt$ robots-https.txt [L]
+```
+  * Rename robots.txt to robots-https.txt 
+  
+  * Add a new robots.txt with that content
+
+```
+User-agent: *
+Disallow: /
+```
+
+
 
 # How to upgrade Pi-Engine
 
