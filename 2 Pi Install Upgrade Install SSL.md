@@ -55,7 +55,7 @@ RewriteRule ^robots.txt$ robots-https.txt [L]
 User-agent: *
 Disallow: /
 ```
-
+  * NB : rel=canonical tag can be another solution
 
 
 # How to upgrade Pi-Engine
