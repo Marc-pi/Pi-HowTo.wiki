@@ -31,31 +31,30 @@ Now that your Pi Website is running, you need to
 * If you set your certificate before installing Pi, there is nothing to do. the installer will detect
 * if you installed Pi without SSL certificate, here is what you need to do
    * edit /var/config/host.php : change Resource URIs ('www', 'upload', 'static') from http to https
-   * update your www/htaccess to add this rule (redirect all http calls to https)
-
+* add https to your GWT, as if it were a new site : you will monitor both (http and non https) Google Warnings, to check how Google handles redirections and indexation.
+* update your GA : edit profile and change to https (unlike GWT, keep the same profile)
+* update your sitemaps, on GWT and in your robot.txt
+* robots are indexing both http and https version : to prevent your SEO ranking from duplicate content penality, you need to block indexation of http pages. For that purpose
+ * update your www/htaccess to add this rule (redirect all http calls to https)
 ```
 # Rewrite for SEO purpose, manage SSL
 RewriteCond %{SERVER_PORT} 80
 RewriteRule ^(.*)$ https://www.yoursite.com/$1 [R=301,L]
 ```
-* add https to your GWT, as if it were a new site : you will monitor both (http and non https) Google Warnings, to check how Google handles redirections and indexation.
-* update your GA : edit profile and change to https (unlike GWT, keep the same profile)
-* update your sitemaps, on GWT and in your robot.txt
-* robots are indexing both http and https version : to prevent your SEO ranking from duplicate content penality, you need to block indexation of http pages. For that purpose
-   * update your htaccess like this
+   * there is no need manage a redirection for robots.txt file (like below), the previous rewrite rule handles that for you and the robots
 ```
 # Rewrite for SEO purpose, manage SSL
 RewriteCond %{SERVER_PORT} 80
 RewriteRule ^(.*)$ https://www.yoursite.com/$1 [R=301,L]
 RewriteRule ^robots.txt$ robots-https.txt [L]
 ```
-  * Rename robots.txt to robots-https.txt 
-  * Add a new robots.txt with that content
+with a Rename robots.txt to robots-https.txt, and a new robots.txt with that content
 ```
 User-agent: *
 Disallow: /
 ```
-  * NB : rel=canonical tag can be another solution
+  * NB : rel=canonical tag could be another solution, but rewrite rule with 301 handles that for you
+* you can check how google handles your urls with a google search : `site:www.yoursite.com`
 
 
 # How to upgrade Pi-Engine
