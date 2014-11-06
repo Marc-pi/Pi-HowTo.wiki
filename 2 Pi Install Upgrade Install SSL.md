@@ -40,7 +40,8 @@ RewriteRule ^(.*)$ https://www.yoursite.com/$1 [R=301,L]
 ```
 * add https to your GWT, as if it were a new site : you will monitor both (http and non https) Google Warnings, to check how Google handles redirections and indexation.
 * update your GA : edit profile and change to https (unlike GWT, keep the same profile)
-* update your sitemaps, even on GWT,
+* update your sitemaps, on GWT and in your robot.txt
+* xxxx
 
 # How to upgrade Pi-Engine
 
