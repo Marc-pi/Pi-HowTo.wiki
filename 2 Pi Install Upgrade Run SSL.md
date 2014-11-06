@@ -41,7 +41,7 @@ Now that your Pi Website is running, you need to
 RewriteCond %{SERVER_PORT} 80
 RewriteRule ^(.*)$ https://www.yoursite.com/$1 [R=301,L]
 ```
-   * you can check at any time how google handles your urls with a google search : `site:www.yoursite.com`
+   * you can check at any time how google handles your urls with a google search : `site:www.yoursite.com` or better in your GWT account
    * NB there is no need manage a redirection for robots.txt file (like below), the previous rewrite rule handles that for you and the robots
 ```
 # Rewrite for SEO purpose, manage SSL
