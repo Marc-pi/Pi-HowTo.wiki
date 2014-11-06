@@ -41,7 +41,7 @@ Now that your Pi Website is running, you need to
 RewriteCond %{SERVER_PORT} 80
 RewriteRule ^(.*)$ https://www.yoursite.com/$1 [R=301,L]
 ```
-   * there is no need manage a redirection for robots.txt file (like below), the previous rewrite rule handles that for you and the robots
+   * NB there is no need manage a redirection for robots.txt file (like below), the previous rewrite rule handles that for you and the robots
 ```
 # Rewrite for SEO purpose, manage SSL
 RewriteCond %{SERVER_PORT} 80
@@ -53,7 +53,8 @@ with a Rename robots.txt to robots-https.txt, and a new robots.txt with that con
 User-agent: *
 Disallow: /
 ```
-  * NB : rel=canonical tag could be another solution, but rewrite rule with 301 handles that for you
+  * NB : rel=canonical tag could be another solution, but rewrite rule with 301 handles that for you also
+
 * you can check how google handles your urls with a google search : `site:www.yoursite.com`
 
 
