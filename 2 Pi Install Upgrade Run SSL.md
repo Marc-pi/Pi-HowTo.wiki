@@ -70,7 +70,8 @@ Disallow: /
    * var/config/engine.php ( very important ) 
    * var/config/module.meta.php 
    * var/config/service.database.php
-* update the system+profile modules from system/module admin
+* upload this modified distro to your hosting
+* update the core modules (system/profile/comment/etc.) from system/module admin
 * upload to usr/theme and usr/module the modified versions of your your theme and modules (in accordance with core changes)
    * for modules, update those from system/module admin
    * for theme, update theme in system/theme admin
