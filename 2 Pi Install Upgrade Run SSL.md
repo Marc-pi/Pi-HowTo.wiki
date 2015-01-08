@@ -60,6 +60,23 @@ Disallow: /
 
 # How to upgrade Pi-Engine
 
+**How to upgrade core and modules**
+* download the pi package
+* make a backup of your site files and db
+* from downloaded package, delete those dir or files (ensure the new distro did not change those)
+   * /www/setup
+   * upload folder 
+   * boot.php 
+   * .htaccess 
+   * var/config/host.php 
+   * var/config/engine.php ( very important ) 
+   * var/config/module.meta.php 
+   * var/config/service.database.php
+* update your theme and modules in accordance with core changes
+* run the module update from system/module admin
+
+
 **How to upgrade a theme**
 * upload your new theme in usr/theme/
 * update theme in system/theme admin
+
