@@ -67,7 +67,7 @@ Disallow: /
    * www/ boot.php 
    * www/.htaccess 
    * var/config/host.php 
-   * var/config/engine.php ( very important ) 
+   * var/config/engine.php
    * var/config/module.meta.php 
    * var/config/service.database.php
 * upload this modified distro to your hosting
