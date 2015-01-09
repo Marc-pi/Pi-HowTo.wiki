@@ -72,7 +72,7 @@ Disallow: /
    * www/robots.txt ( Just if you have custom robots.txt , but need check by last version )
    * var/config/host.php 
    * var/config/engine.php
-   * var/config/module.meta.php 
+   * var/config/module.meta.php (not needed, created by setup)
    * var/config/service.database.php
    * var/config/... ( Check other config files if you have any change )
 * upload this modified distro to your hosting
