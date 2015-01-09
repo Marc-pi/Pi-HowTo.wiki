@@ -63,13 +63,18 @@ Disallow: /
 * make a full backup of your site files and of you db
 * download the pi package
 * from downloaded package, delete those dir or files (ensure the new distro did not change those)
-   * /www/setup
-   * www/ boot.php 
+   * www/setup
+   * www/asset
+   * www/upload
+   * www/boot.php 
    * www/.htaccess 
+   * www/favicon.ico ( Just if you have custom favicon.ico )
+   * www/robots.txt ( Just if you have custom robots.txt , but need check by last version )
    * var/config/host.php 
    * var/config/engine.php
    * var/config/module.meta.php 
    * var/config/service.database.php
+   * var/config/... ( Check other config files if you have any change )
 * upload this modified distro to your hosting
 * update the core modules (system/profile/comment/etc.) from system/module admin
 * upload to usr/theme and usr/module the modified versions of your your theme and modules (in accordance with core changes)
