@@ -60,7 +60,9 @@ Disallow: /
 
 # How to upgrade Pi-Engine to a new core version
 
-* make a full backup of your site files and of you db
+* always test the ugrade prior to production environment upgrade
+
+* make a full backup of your site files and of your db
 * download the pi package
 * from downloaded package, delete those dir or files (ensure the new distro did not change those)
    * www/setup
