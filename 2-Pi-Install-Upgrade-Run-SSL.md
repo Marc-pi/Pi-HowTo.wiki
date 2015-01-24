@@ -33,7 +33,7 @@ Now that your Pi Website is running, you need to
    * edit /var/config/host.php : change Resource URIs ('www', 'upload', 'static') from http to https
 * add https to your GWT, as if it were a new site : you will monitor both (http and non https) Google Warnings, to check how Google handles redirections and indexation.
 * update your GA : edit profile and change to https (unlike GWT, keep the same profile)
-* update your sitemaps, on GWT and in your robot.txt
+* update your sitemaps : delete the sitemap from old GWT, link sitemap to the new GWT and update your robot.txt
 * robots are indexing both http and https version : to prevent your SEO ranking from duplicate content penality, you need to block indexation of http pages. For that purpose
  * update your www/htaccess to add this rule (redirect all http calls to https)
 ```
