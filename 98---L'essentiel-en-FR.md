@@ -6,7 +6,7 @@
 * siteweb = core + plusieurs modules avec templates admin/front/blocks + (1,n) themes avec surchages templates
 * Il est multi-rôles avec granulométrie
 * MultiSGBD / multi-cache (plusieurs drivers)
-* multi-instance/multisite possible
+* multi-instance/multi-site possible
 * ZF + jquery + Bootstrap + CKEditor + lib tierces (ex: geoip, plugin jquery, etc.)
 * connexion admin
 
