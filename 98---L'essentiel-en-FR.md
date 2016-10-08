@@ -4,7 +4,8 @@
 **Un site Pi-Engine = le core + modules + themes**
 
 * Mon site : core + + modules avec templates admin/front/blocks + themes avec surchages templates
-* Il est multi-rôles
+* Il est multi-rôles / multiDB / multi-cache
+* multi-instance/multisite possible
 * connexion admin
 
 > Doc générale
