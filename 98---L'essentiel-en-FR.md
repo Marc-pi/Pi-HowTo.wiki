@@ -1,54 +1,56 @@
 
 =====
 
-Un site Pi-Engine = le core + modules + themes
-Il est multi-rôles
-La connexion en temps qu'admin : www.monsite.com/admin/ (elle est distincte de celle des utilisateurs pour cloisonner la sécu)
+* Un site Pi-Engine = le core + modules + themes
+* Il est multi-rôles
+* La connexion en temps qu'admin : www.monsite.com/admin/ (elle est distincte de celle des utilisateurs pour cloisonner la sécu)
 
-Pas mal d'éléments de base sont là https://github.com/Marc-pi/Pi-HowTo/wiki
-Côté dev, plusieurs éléments techniques là https://github.com/pi-engine/pi/wiki devraient t’intéresser (dev module, Route, DB, Permissions, etc.)
+* Pas mal d'éléments de base sont là https://github.com/Marc-pi/Pi-HowTo/wiki
+* Côté dev, plusieurs éléments techniques là https://github.com/pi-engine/pi/wiki devraient t’intéresser (dev module, Route, DB, Permissions, etc.)
 
-Le mieux c'est d'installer le package Pi-Engine pour comprendre avec l'aide des modules Core (System/Article/Demo) et les thèmes Core
+> Le mieux c'est d'installer le package Pi-Engine pour comprendre avec l'aide des modules Core (System/Article/Demo) et les thèmes Core
 
 =====
 
 **GitHub**
 
-Il faut forker le module et pousser un PR depuis ton répertoire local
-cdes essentielles voir https://github.com/Marc-pi/Pi-HowTo/wiki (§ GitHub Cheat Sheet)
+* Il faut forker le module et pousser un PR depuis ton répertoire local
+* cdes essentielles voir https://github.com/Marc-pi/Pi-HowTo/wiki (§ GitHub Cheat Sheet)
 
 ======
 
 **repositories Pi-Engine**
 
-github.com/pi-engine/pi => core
-github.com/pi-module => modules publics
-+ répertoires personnels pour les themes
+* github.com/pi-engine/pi => core
+* github.com/pi-module => modules publics
+* + répertoires personnels pour les themes
 
 ======
 
 **Intéraction Core vs Modules**
 
 Tout est module dans le Core, yc le module System : les modules, mais aussi les thèmes
-/lib : librairies Zend et Pi Core, et quelques librairies complémentaires qui n'ont pas besoin d'accès web
-/ usr : pour stocker les modules et les thèmes
-/ var : variables statiques du site, /var/config/ est très important
-/www : webroot, comprend aussi les librairies front (ex: js), et les images (/upload)
+* /lib : librairies Zend et Pi Core, et quelques librairies complémentaires qui n'ont pas besoin d'accès web
+* / usr : pour stocker les modules et les thèmes
+* / var : variables statiques du site, /var/config/ est très important
+* /www : webroot, comprend aussi les librairies front (ex: js), et les images (/upload)
 
-C'est ainsi que dans une configuration multi-site (ce qui est mon cas) : 
-/lib et /usr sont partagés
-/var et /www sont spécifiques au site
+C'est ainsi que dans une configuration multi-site : 
+* /lib et /usr sont partagés
+* /var et /www sont spécifiques au site
 
-Chaque module a ses des paramètres (cf onglet config)
-Un certain nombre de fichiers minimaux sont indispensables pour qu'un module puisse s'installer, cela permet au core de générer les panneaux d'admin minimaux, et de le lister dans la liste des modules
-Chaque module s'installe et s'upgrade (script upgrade à créer dans le module si DB doit être modifiée)
-On peut cloner un module
+Spécificités modules :
+* Chaque module a ses propres paramètres (cf onglet config)
+* Un certain nombre de fichiers minimaux sont indispensables pour qu'un module puisse s'installer, cela permet au core de générer les panneaux d'admin minimaux, et de le lister dans la liste des modules
+* Chaque module s'installe et s'upgrade (script upgrade à créer dans le module si DB doit être modifiée)
+* On peut cloner un module
 
-voir readme ici https://github.com/pi-engine/pi/tree/develop/usr/module
-voir module demo (cf pi-engine/pi/usr/module)
-voir avancées sur module Guestbook https://github.com/pi-module/guestbook, voltan vient tout juste de le créer
+Doc modules : 
+* voir readme ici https://github.com/pi-engine/pi/tree/develop/usr/module
+* voir module demo (cf pi-engine/pi/usr/module)
+* voir avancées sur module Guestbook https://github.com/pi-module/guestbook, voltan vient tout juste de le créer
 
-structure module
+Structure module
 /usr/module/config.php required
 /usr/module/config/ required
 /usr/module/src/ required
@@ -63,9 +65,10 @@ structure module
 **Theme vs Templates**
 
 voir readme ici https://github.com/pi-engine/pi/tree/develop/usr/theme
-un theme apporte la structure du design, ensuite ce sont les templates des modules qui agissent
-Il y a un système de blocks avec positions prédéterminées où l'on décide d'y placer un block (dans l'admin système)
-Chaque module a des templates admin, front et blocks
-Chaque module a ses propres templates, mais il est possible de les surcharger via le theme du site (usr/theme/mytheme/module/xxxxx)
-Les templates utilisent des Variables gettext pour la traduction
-Ils sont en .phtml
+
+* un theme apporte la structure du design, ensuite ce sont les templates des modules qui agissent
+* Il y a un système de blocks avec positions prédéterminées où l'on décide d'y placer un block (dans l'admin système)
+* Chaque module a des templates admin, front et blocks
+* Chaque module a ses propres templates, mais il est possible de les surcharger via le theme du site (usr/theme/mytheme/module/xxxxx)
+* Les templates utilisent des Variables gettext pour la traduction
+* Ils sont en .phtml
