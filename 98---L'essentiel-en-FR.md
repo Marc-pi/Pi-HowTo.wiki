@@ -1,8 +1,9 @@
 
 =====
 
-**Un site Pi-Engine = le core + modules avec templates admin/front/blocks + themes et surchages templates**
+**Un site Pi-Engine = le core + modules + themes**
 
+* Mon site : core + + modules avec templates admin/front/blocks + themes avec surchages templates
 * Il est multi-rôles
 * connexion admin
 
