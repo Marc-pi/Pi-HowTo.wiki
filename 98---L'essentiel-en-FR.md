@@ -3,7 +3,7 @@
 
 **Un site Pi-Engine = le core + modules + themes**
 
-* Mon site : core + + modules avec templates admin/front/blocks + themes avec surchages templates
+* siteweb = core + plusieurs modules avec templates admin/front/blocks + (1,n) themes avec surchages templates
 * Il est multi-rôles / multiDB / multi-cache
 * multi-instance/multisite possible
 * connexion admin
