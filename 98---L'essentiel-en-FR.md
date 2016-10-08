@@ -1,3 +1,6 @@
+
+=====
+
 Un site Pi-Engine = le core + modules + themes
 Il est multi-rôles
 La connexion en temps qu'admin : www.monsite.com/admin/ (elle est distincte de celle des utilisateurs pour cloisonner la sécu)
@@ -7,16 +10,18 @@ Côté dev, plusieurs éléments techniques là https://github.com/pi-engine/pi/
 
 Le mieux c'est d'installer le package Pi-Engine pour comprendre avec l'aide des modules Core (System/Article/Demo) et les thèmes Core
 
-== GitHub ==
+==================
+
+**GitHub**
 Il faut forker le module et pousser un PR depuis ton répertoire local
 cdes essentielles voir https://github.com/Marc-pi/Pi-HowTo/wiki (§ GitHub Cheat Sheet)
 
-== Repositories Pi-Engine ==
+**repositories Pi-Engine**
 github.com/pi-engine/pi => core
 github.com/pi-module => modules publics
 + répertoires persos theme
 
-== Intéraction Core vs Modules ==
+**Intéraction Core vs Modules**
 Tout est module dans le Core, yc le module System : les modules, mais aussi les thèmes
 /lib : librairies Zend et Pi Core, et quelques librairies complémentaires qui n'ont pas besoin d'accès web
 / usr : pour stocker les modules et les thèmes
@@ -46,7 +51,7 @@ structure module
 /usr/module/public/
 /usr/module/locale/
 
-== Theme vs Templates ==
+**Theme vs Templates**
 voir readme ici https://github.com/pi-engine/pi/tree/develop/usr/theme
 un theme apporte la structure du design, ensuite ce sont les templates des modules qui agissent
 Il y a un système de blocks avec positions prédéterminées où l'on décide d'y placer un block (dans l'admin système)
