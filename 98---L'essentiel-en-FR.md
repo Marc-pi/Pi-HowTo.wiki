@@ -54,9 +54,9 @@ C'est ainsi que dans une configuration multi-site :
 * voir avancées sur module Guestbook https://github.com/pi-module/guestbook, voltan vient tout juste de le créer
 
 **Structure module**
-* /usr/module/config.php required
-* /usr/module/config/ required
-* /usr/module/src/ required
+* /usr/module/config.php (required)
+* /usr/module/config/ (required)
+* /usr/module/src/ (required)
 * /usr/module/asset/
 * /usr/module/template/
 * /usr/module/sql/
