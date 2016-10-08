@@ -6,7 +6,7 @@
 * La connexion en temps qu'admin : www.monsite.com/admin/ (elle est distincte de celle des utilisateurs pour cloisonner la sécu)
 
 * Pas mal d'éléments de base sont là https://github.com/Marc-pi/Pi-HowTo/wiki
-* Côté dev, plusieurs éléments techniques là https://github.com/pi-engine/pi/wiki devraient t’intéresser (dev module, Route, DB, Permissions, etc.)
+* Côté dev, plusieurs éléments techniques là https://github.com/pi-engine/pi/wiki (dev module, Route, DB, Permissions, etc.)
 
 > Le mieux c'est d'installer le package Pi-Engine pour comprendre avec l'aide des modules Core (System/Article/Demo) et les thèmes Core
 
