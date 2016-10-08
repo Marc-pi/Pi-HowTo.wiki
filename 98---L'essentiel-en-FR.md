@@ -46,11 +46,14 @@ C'est ainsi que dans une configuration multi-site :
 * /var et /www sont spécifiques au site
 
 
+=====
+
 **Core Lib & Helper**
 
 * Core pi engine : https://github.com/pi-engine/pi/tree/develop/lib/Pi/
 * View/Helper : https://github.com/pi-engine/pi/tree/develop/lib/Pi/View/Helper
 
+====
 
 **Spécificités modules**
 
