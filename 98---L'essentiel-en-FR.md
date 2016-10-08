@@ -1,7 +1,7 @@
 
 =====
 
-* Un site Pi-Engine = le core + modules + themes
+> Un site Pi-Engine = le core + modules + themes
 * Il est multi-rôles
 * La connexion en temps qu'admin : www.monsite.com/admin/ (elle est distincte de celle des utilisateurs pour cloisonner la sécu)
 
