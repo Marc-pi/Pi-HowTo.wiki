@@ -55,7 +55,9 @@ C'est ainsi que dans une configuration multi-site :
 > Doc modules
 * voir readme ici https://github.com/pi-engine/pi/tree/develop/usr/module
 * voir module demo (cf pi-engine/pi/usr/module)
-* voir avancées sur module Guestbook https://github.com/pi-module/guestbook, voltan vient tout juste de le créer
+* voir un module simple (ex: contact, comment, etc.
+* voir un module plus évolué : news
+* voir un module récent pour apprendre pas à pas (ex : Guestbook https://github.com/pi-module/guestbook)
 
 **Structure module**
 * /usr/module/config.php (required)
