@@ -21,7 +21,7 @@
 **GitHub**
 
 * Il faut forker le module et pousser un PR depuis ton répertoire local
-* cdes essentielles voir https://github.com/Marc-pi/Pi-HowTo/wiki/8-GitHub-Cheat-Sheet (GitHub Cheat Sheet)
+* cdes essentielles GitHub Cheat Sheet voir https://github.com/Marc-pi/Pi-HowTo/wiki/8-GitHub-Cheat-Sheet
 
 ======
 
