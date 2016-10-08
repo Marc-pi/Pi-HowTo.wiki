@@ -19,7 +19,7 @@
 
 ======
 
-**repositories Pi-Engine**
+**Repositories GH Pi-Engine**
 
 * github.com/pi-engine/pi => core
 * github.com/pi-module => modules publics
@@ -39,32 +39,35 @@ C'est ainsi que dans une configuration multi-site :
 * /lib et /usr sont partagés
 * /var et /www sont spécifiques au site
 
-Spécificités modules :
+** Spécificités modules**
+
 * Chaque module a ses propres paramètres (cf onglet config)
 * Un certain nombre de fichiers minimaux sont indispensables pour qu'un module puisse s'installer, cela permet au core de générer les panneaux d'admin minimaux, et de le lister dans la liste des modules
 * Chaque module s'installe et s'upgrade (script upgrade à créer dans le module si DB doit être modifiée)
 * On peut cloner un module
 
-Doc modules : 
+> Doc modules
 * voir readme ici https://github.com/pi-engine/pi/tree/develop/usr/module
 * voir module demo (cf pi-engine/pi/usr/module)
 * voir avancées sur module Guestbook https://github.com/pi-module/guestbook, voltan vient tout juste de le créer
 
-Structure module
-/usr/module/config.php required
-/usr/module/config/ required
-/usr/module/src/ required
-/usr/module/asset/
-/usr/module/template/
-/usr/module/sql/
-/usr/module/public/
-/usr/module/locale/
+**Structure module**
+* /usr/module/config.php required
+* /usr/module/config/ required
+* /usr/module/src/ required
+* /usr/module/asset/
+* /usr/module/template/
+* /usr/module/sql/
+* /usr/module/public/
+* /usr/module/locale/
 
 =====
 
 **Theme vs Templates**
 
-voir readme ici https://github.com/pi-engine/pi/tree/develop/usr/theme
+> Doc Themes
+* voir readme ici https://github.com/pi-engine/pi/tree/develop/usr/theme
+
 
 * un theme apporte la structure du design, ensuite ce sont les templates des modules qui agissent
 * Il y a un système de blocks avec positions prédéterminées où l'on décide d'y placer un block (dans l'admin système)
