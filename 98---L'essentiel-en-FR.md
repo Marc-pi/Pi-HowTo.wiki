@@ -41,7 +41,7 @@ C'est ainsi que dans une configuration multi-site :
 * /lib et /usr sont partagés
 * /var et /www sont spécifiques au site
 
-** Spécificités modules**
+**Spécificités modules**
 
 * Chaque module a ses propres paramètres (cf onglet config)
 * Un certain nombre de fichiers minimaux sont indispensables pour qu'un module puisse s'installer, cela permet au core de générer les panneaux d'admin minimaux, et de le lister dans la liste des modules
