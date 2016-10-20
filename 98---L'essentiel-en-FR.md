@@ -93,3 +93,17 @@ C'est ainsi que dans une configuration multi-site :
 * Chaque module a ses propres templates, mais il est possible de les surcharger via le theme du site (usr/theme/mytheme/module/xxxxx)
 * Les templates utilisent des Variables gettext pour la traduction
 * Ils sont en .phtml
+
+====
+
+**Mise à jour cache modules**
+
+* quand un module est installé, les fichiers utiles sont copiés dans le webroot/asset/module-mymodule
+Sont concernés les fichiers css, js, etc. spécifiques au module
+* le cache est mis à jour à chaque update de version, ou si on clear/regenere le cache (module système)
+
+**Versioning module**
+
+On change de version à chaque fois 
+* qu'on modifie les fichiers de mymodule/config
+* ou qu'on modifie la structure de la DB (i.e. une modif majeure / script d'upgrade à construire, qu'il faut mettre dans mymodule\src\Installer\Action\update.php)
