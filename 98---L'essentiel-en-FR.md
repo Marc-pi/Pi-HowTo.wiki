@@ -107,3 +107,13 @@ Sont concernés les fichiers css, js, etc. spécifiques au module
 On change de version à chaque fois 
 * qu'on modifie les fichiers de mymodule/config
 * ou qu'on modifie la structure de la DB (i.e. une modif majeure / script d'upgrade à construire, qu'il faut mettre dans mymodule\src\Installer\Action\update.php)
+
+**Gestion du Cache**
+* plusieurs systèmes de cache sont gérés au setup/install du site. ensuite si on veut modifier c'est dans les /var/config (voir $ dédié dans les Pi-How-To)
+* modules / on peut clearer le cache et le regenerer : 2 onglets dans le module système
+* themes / il y un bouton mettre à jour dans l'onglet theme du module système (sous onglet themes installés)
+
+**Variables gettext**
+* le fichier default.po est le fichiers des variables communes au front et à l'admin (cela est configuré dans `var/config/application.admin.php` >> cf Inherit from `application.front.php`)
+* on ajoute dans admin.po les variables spécifiques à l'admin, pas nécessaire de dupliquer
+* l'anglais est bien sûr la langue de base des variables
