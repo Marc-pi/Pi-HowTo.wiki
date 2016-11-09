@@ -45,6 +45,7 @@ C'est ainsi que dans une configuration multi-site :
 * /lib et /usr sont partagés
 * /var et /www sont spécifiques au site
 
+======
 
 **Intéraction Pi Web vs iOS/Android App**
 
