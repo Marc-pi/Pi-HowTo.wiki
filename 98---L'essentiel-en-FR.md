@@ -21,11 +21,12 @@
 **Mode Debug**
 var/config/engine.php
 
+'''
 // Run mode. Potential values:
         // production - for production;
         // debug - for users debugging;
         // development - for developers
-
+'''
 Cela permet d'afficher les logs sql et messages erreurs PHP
 laisser vide pour production
 
